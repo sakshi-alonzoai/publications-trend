@@ -1,0 +1,1634 @@
+venue,year,cat_name,n,tot,share
+ACL,2000,Conversational AI and Social Dynamics,8,117,0.06837606837606838
+ACL,2000,Efficient Transformer LLM Training,1,117,0.008547008547008548
+ACL,2000,"Fairness, Ranking, and Conformal Prediction",1,117,0.008547008547008548
+ACL,2000,Graph Neural Networks and Generation,1,117,0.008547008547008548
+ACL,2000,Information Extraction & Summarization,19,117,0.1623931623931624
+ACL,2000,LLM Knowledge & Question Answering,7,117,0.05982905982905983
+ACL,2000,LLM Reasoning and Agentic Tool Use,1,117,0.008547008547008548
+ACL,2000,Machine Translation and Multilingual NLP,76,117,0.6495726495726496
+ACL,2000,Reinforcement Learning Foundations,1,117,0.008547008547008548
+ACL,2000,Speech and Audio Language Models,1,117,0.008547008547008548
+ACL,2000,Stochastic and Convex Optimization,1,117,0.008547008547008548
+ACL,2001,3D Scene Reconstruction and Geometry,1,125,0.008
+ACL,2001,Conversational AI and Social Dynamics,11,125,0.088
+ACL,2001,Graph Neural Networks and Generation,1,125,0.008
+ACL,2001,Information Extraction & Summarization,21,125,0.168
+ACL,2001,LLM Knowledge & Question Answering,17,125,0.136
+ACL,2001,Machine Translation and Multilingual NLP,72,125,0.576
+ACL,2001,Speech and Audio Language Models,1,125,0.008
+ACL,2001,Vision-Language Models & Captioning,1,125,0.008
+ACL,2002,Bayesian Inference for Dynamical Systems,1,99,0.010101010101010102
+ACL,2002,Conversational AI and Social Dynamics,3,99,0.030303030303030304
+ACL,2002,Efficient Transformer LLM Training,1,99,0.010101010101010102
+ACL,2002,"Fairness, Ranking, and Conformal Prediction",1,99,0.010101010101010102
+ACL,2002,Information Extraction & Summarization,26,99,0.26262626262626265
+ACL,2002,Kernel and Spectral Methods,1,99,0.010101010101010102
+ACL,2002,LLM Knowledge & Question Answering,11,99,0.1111111111111111
+ACL,2002,LLM Reasoning and Agentic Tool Use,2,99,0.020202020202020204
+ACL,2002,Machine Translation and Multilingual NLP,52,99,0.5252525252525253
+ACL,2002,Semi-Supervised Learning & Domain Adaptation,1,99,0.010101010101010102
+ACL,2003,Adversarial Robustness & ML Security,1,157,0.006369426751592357
+ACL,2003,Conversational AI and Social Dynamics,12,157,0.07643312101910828
+ACL,2003,Efficient Transfer and Model Reuse,1,157,0.006369426751592357
+ACL,2003,"Fairness, Ranking, and Conformal Prediction",1,157,0.006369426751592357
+ACL,2003,Human Video Understanding & Motion,1,157,0.006369426751592357
+ACL,2003,Information Extraction & Summarization,51,157,0.3248407643312102
+ACL,2003,Kernel and Spectral Methods,1,157,0.006369426751592357
+ACL,2003,LLM Knowledge & Question Answering,14,157,0.08917197452229299
+ACL,2003,LLM Reasoning and Agentic Tool Use,1,157,0.006369426751592357
+ACL,2003,Machine Translation and Multilingual NLP,69,157,0.4394904458598726
+ACL,2003,Object Recognition and Feature Matching,2,157,0.012738853503184714
+ACL,2003,Speech and Audio Language Models,3,157,0.01910828025477707
+ACL,2004,Conversational AI and Social Dynamics,15,165,0.09090909090909091
+ACL,2004,Graph Neural Networks and Generation,1,165,0.006060606060606061
+ACL,2004,Information Extraction & Summarization,53,165,0.3212121212121212
+ACL,2004,Kernel and Spectral Methods,1,165,0.006060606060606061
+ACL,2004,LLM Knowledge & Question Answering,8,165,0.048484848484848485
+ACL,2004,LLM Reasoning and Agentic Tool Use,2,165,0.012121212121212121
+ACL,2004,Machine Translation and Multilingual NLP,83,165,0.503030303030303
+ACL,2004,Speech and Audio Language Models,2,165,0.012121212121212121
+ACL,2005,Bayesian Inference for Dynamical Systems,1,178,0.0056179775280898875
+ACL,2005,Causal Inference and Discovery,1,178,0.0056179775280898875
+ACL,2005,Conversational AI and Social Dynamics,13,178,0.07303370786516854
+ACL,2005,Efficient Transformer LLM Training,1,178,0.0056179775280898875
+ACL,2005,"Fairness, Ranking, and Conformal Prediction",1,178,0.0056179775280898875
+ACL,2005,Human Video Understanding & Motion,2,178,0.011235955056179775
+ACL,2005,Information Extraction & Summarization,44,178,0.24719101123595505
+ACL,2005,LLM Knowledge & Question Answering,17,178,0.09550561797752809
+ACL,2005,LLM Reasoning and Agentic Tool Use,1,178,0.0056179775280898875
+ACL,2005,Machine Translation and Multilingual NLP,88,178,0.4943820224719101
+ACL,2005,Speech and Audio Language Models,8,178,0.0449438202247191
+ACL,2005,Vision-Language Models & Captioning,1,178,0.0056179775280898875
+ACL,2006,Conversational AI and Social Dynamics,20,325,0.06153846153846154
+ACL,2006,Information Extraction & Summarization,66,325,0.20307692307692307
+ACL,2006,LLM Knowledge & Question Answering,20,325,0.06153846153846154
+ACL,2006,LLM Reasoning and Agentic Tool Use,1,325,0.003076923076923077
+ACL,2006,Machine Translation and Multilingual NLP,209,325,0.6430769230769231
+ACL,2006,Speech and Audio Language Models,7,325,0.021538461538461538
+ACL,2006,Vision-Language Models & Captioning,2,325,0.006153846153846154
+ACL,2007,Conversational AI and Social Dynamics,19,253,0.07509881422924901
+ACL,2007,Efficient Transformer LLM Training,1,253,0.003952569169960474
+ACL,2007,"Fairness, Ranking, and Conformal Prediction",1,253,0.003952569169960474
+ACL,2007,Graph Neural Networks and Generation,1,253,0.003952569169960474
+ACL,2007,Information Extraction & Summarization,63,253,0.2490118577075099
+ACL,2007,Kernel and Spectral Methods,6,253,0.023715415019762844
+ACL,2007,LLM Knowledge & Question Answering,15,253,0.05928853754940711
+ACL,2007,Machine Translation and Multilingual NLP,137,253,0.541501976284585
+ACL,2007,Object Recognition and Feature Matching,2,253,0.007905138339920948
+ACL,2007,Reinforcement Learning Foundations,1,253,0.003952569169960474
+ACL,2007,Semi-Supervised Learning & Domain Adaptation,3,253,0.011857707509881422
+ACL,2007,Speech and Audio Language Models,2,253,0.007905138339920948
+ACL,2007,Vision-Language Models & Captioning,2,253,0.007905138339920948
+ACL,2008,3D Scene Reconstruction and Geometry,1,228,0.0043859649122807015
+ACL,2008,Conversational AI and Social Dynamics,20,228,0.08771929824561403
+ACL,2008,"Fairness, Ranking, and Conformal Prediction",4,228,0.017543859649122806
+ACL,2008,Human Video Understanding & Motion,1,228,0.0043859649122807015
+ACL,2008,Information Extraction & Summarization,66,228,0.2894736842105263
+ACL,2008,Kernel and Spectral Methods,3,228,0.013157894736842105
+ACL,2008,LLM Knowledge & Question Answering,12,228,0.05263157894736842
+ACL,2008,LLM Reasoning and Agentic Tool Use,2,228,0.008771929824561403
+ACL,2008,Machine Translation and Multilingual NLP,105,228,0.4605263157894737
+ACL,2008,Object Recognition and Feature Matching,3,228,0.013157894736842105
+ACL,2008,Online Learning and Bandits,1,228,0.0043859649122807015
+ACL,2008,Speech and Audio Language Models,9,228,0.039473684210526314
+ACL,2008,Visual Recognition and Object Detection,1,228,0.0043859649122807015
+ACL,2009,Bayesian Inference for Dynamical Systems,1,249,0.004016064257028112
+ACL,2009,Causal Inference and Discovery,1,249,0.004016064257028112
+ACL,2009,Conversational AI and Social Dynamics,21,249,0.08433734939759036
+ACL,2009,Efficient Transformer LLM Training,1,249,0.004016064257028112
+ACL,2009,"Fairness, Ranking, and Conformal Prediction",1,249,0.004016064257028112
+ACL,2009,Information Extraction & Summarization,60,249,0.24096385542168675
+ACL,2009,LLM Knowledge & Question Answering,14,249,0.05622489959839357
+ACL,2009,LLM Reasoning and Agentic Tool Use,1,249,0.004016064257028112
+ACL,2009,Machine Translation and Multilingual NLP,133,249,0.5341365461847389
+ACL,2009,Object Recognition and Feature Matching,1,249,0.004016064257028112
+ACL,2009,Semi-Supervised Learning & Domain Adaptation,5,249,0.020080321285140562
+ACL,2009,Speech and Audio Language Models,6,249,0.024096385542168676
+ACL,2009,Stochastic and Convex Optimization,1,249,0.004016064257028112
+ACL,2009,Vision-Language Models & Captioning,3,249,0.012048192771084338
+ACL,2014,3D Scene Reconstruction and Geometry,1,351,0.002849002849002849
+ACL,2014,Adversarial Robustness & ML Security,1,351,0.002849002849002849
+ACL,2014,Bayesian Inference for Dynamical Systems,2,351,0.005698005698005698
+ACL,2014,Conversational AI and Social Dynamics,26,351,0.07407407407407407
+ACL,2014,Efficient Transformer LLM Training,1,351,0.002849002849002849
+ACL,2014,Human Video Understanding & Motion,1,351,0.002849002849002849
+ACL,2014,Information Extraction & Summarization,108,351,0.3076923076923077
+ACL,2014,Kernel and Spectral Methods,4,351,0.011396011396011397
+ACL,2014,LLM Knowledge & Question Answering,16,351,0.045584045584045586
+ACL,2014,LLM Reasoning and Agentic Tool Use,3,351,0.008547008547008548
+ACL,2014,Machine Translation and Multilingual NLP,174,351,0.49572649572649574
+ACL,2014,Reinforcement Learning Foundations,1,351,0.002849002849002849
+ACL,2014,Speech and Audio Language Models,5,351,0.014245014245014245
+ACL,2014,Vision-Language Models & Captioning,8,351,0.022792022792022793
+ACL,2015,3D Scene Reconstruction and Geometry,1,388,0.002577319587628866
+ACL,2015,Computational Neuroscience & Spiking Networks,1,388,0.002577319587628866
+ACL,2015,Conversational AI and Social Dynamics,43,388,0.11082474226804123
+ACL,2015,Efficient Transformer LLM Training,1,388,0.002577319587628866
+ACL,2015,"Fairness, Ranking, and Conformal Prediction",2,388,0.005154639175257732
+ACL,2015,Human Video Understanding & Motion,1,388,0.002577319587628866
+ACL,2015,Information Extraction & Summarization,124,388,0.31958762886597936
+ACL,2015,Kernel and Spectral Methods,2,388,0.005154639175257732
+ACL,2015,LLM Knowledge & Question Answering,32,388,0.08247422680412371
+ACL,2015,LLM Reasoning and Agentic Tool Use,4,388,0.010309278350515464
+ACL,2015,Machine Translation and Multilingual NLP,159,388,0.4097938144329897
+ACL,2015,Object Recognition and Feature Matching,1,388,0.002577319587628866
+ACL,2015,Reinforcement Learning Foundations,1,388,0.002577319587628866
+ACL,2015,Semi-Supervised Learning & Domain Adaptation,1,388,0.002577319587628866
+ACL,2015,Speech and Audio Language Models,6,388,0.015463917525773196
+ACL,2015,Vision-Language Models & Captioning,7,388,0.01804123711340206
+ACL,2015,Visual Recognition and Object Detection,2,388,0.005154639175257732
+ACL,2016,Adversarial Robustness & ML Security,1,391,0.0025575447570332483
+ACL,2016,Conversational AI and Social Dynamics,35,391,0.08951406649616368
+ACL,2016,Deep Learning Theory and Generalization,2,391,0.005115089514066497
+ACL,2016,Efficient Transformer LLM Training,3,391,0.0076726342710997444
+ACL,2016,"Fairness, Ranking, and Conformal Prediction",2,391,0.005115089514066497
+ACL,2016,Graph Neural Networks and Generation,2,391,0.005115089514066497
+ACL,2016,Human Video Understanding & Motion,2,391,0.005115089514066497
+ACL,2016,Information Extraction & Summarization,117,391,0.29923273657289
+ACL,2016,LLM Knowledge & Question Answering,51,391,0.13043478260869565
+ACL,2016,LLM Reasoning and Agentic Tool Use,8,391,0.020460358056265986
+ACL,2016,Machine Translation and Multilingual NLP,148,391,0.37851662404092073
+ACL,2016,Online Learning and Bandits,1,391,0.0025575447570332483
+ACL,2016,Reinforcement Learning Foundations,1,391,0.0025575447570332483
+ACL,2016,Semi-Supervised Learning & Domain Adaptation,2,391,0.005115089514066497
+ACL,2016,Speech and Audio Language Models,2,391,0.005115089514066497
+ACL,2016,Stochastic and Convex Optimization,1,391,0.0025575447570332483
+ACL,2016,Vision-Language Models & Captioning,13,391,0.03324808184143223
+ACL,2017,Adversarial Robustness & ML Security,3,372,0.008064516129032258
+ACL,2017,Conversational AI and Social Dynamics,60,372,0.16129032258064516
+ACL,2017,Deep Learning Theory and Generalization,1,372,0.002688172043010753
+ACL,2017,Efficient Transformer LLM Training,5,372,0.013440860215053764
+ACL,2017,Graph Neural Networks and Generation,1,372,0.002688172043010753
+ACL,2017,Human Video Understanding & Motion,2,372,0.005376344086021506
+ACL,2017,Information Extraction & Summarization,99,372,0.2661290322580645
+ACL,2017,Kernel and Spectral Methods,2,372,0.005376344086021506
+ACL,2017,LLM Knowledge & Question Answering,44,372,0.11827956989247312
+ACL,2017,LLM Reasoning and Agentic Tool Use,10,372,0.026881720430107527
+ACL,2017,LLM Safety and Jailbreak Attacks,2,372,0.005376344086021506
+ACL,2017,Machine Translation and Multilingual NLP,119,372,0.31989247311827956
+ACL,2017,Online Learning and Bandits,1,372,0.002688172043010753
+ACL,2017,Reinforcement Learning Foundations,1,372,0.002688172043010753
+ACL,2017,Semi-Supervised Learning & Domain Adaptation,1,372,0.002688172043010753
+ACL,2017,Speech and Audio Language Models,8,372,0.021505376344086023
+ACL,2017,Vision-Language Models & Captioning,12,372,0.03225806451612903
+ACL,2017,Visual Recognition and Object Detection,1,372,0.002688172043010753
+ACL,2018,3D Scene Reconstruction and Geometry,1,467,0.0021413276231263384
+ACL,2018,Adversarial Robustness & ML Security,1,467,0.0021413276231263384
+ACL,2018,Bayesian Inference for Dynamical Systems,1,467,0.0021413276231263384
+ACL,2018,Conversational AI and Social Dynamics,73,467,0.15631691648822268
+ACL,2018,Efficient Transfer and Model Reuse,2,467,0.004282655246252677
+ACL,2018,Efficient Transformer LLM Training,7,467,0.014989293361884369
+ACL,2018,Human Video Understanding & Motion,1,467,0.0021413276231263384
+ACL,2018,Image Generation with Diffusion Models,1,467,0.0021413276231263384
+ACL,2018,Information Extraction & Summarization,127,467,0.27194860813704497
+ACL,2018,Kernel and Spectral Methods,2,467,0.004282655246252677
+ACL,2018,LLM Knowledge & Question Answering,64,467,0.13704496788008566
+ACL,2018,LLM Reasoning and Agentic Tool Use,10,467,0.021413276231263382
+ACL,2018,LLM Safety and Jailbreak Attacks,1,467,0.0021413276231263384
+ACL,2018,Machine Translation and Multilingual NLP,142,467,0.30406852248394006
+ACL,2018,Online Learning and Bandits,2,467,0.004282655246252677
+ACL,2018,Reinforcement Learning Foundations,1,467,0.0021413276231263384
+ACL,2018,Semi-Supervised Learning & Domain Adaptation,1,467,0.0021413276231263384
+ACL,2018,Speech and Audio Language Models,5,467,0.010706638115631691
+ACL,2018,Vision-Language Models & Captioning,24,467,0.05139186295503212
+ACL,2018,Visual Recognition and Object Detection,1,467,0.0021413276231263384
+ACL,2019,Adversarial Robustness & ML Security,2,824,0.0024271844660194173
+ACL,2019,Bayesian Inference for Dynamical Systems,1,824,0.0012135922330097086
+ACL,2019,Conversational AI and Social Dynamics,162,824,0.1966019417475728
+ACL,2019,Efficient Transfer and Model Reuse,5,824,0.006067961165048544
+ACL,2019,Efficient Transformer LLM Training,22,824,0.02669902912621359
+ACL,2019,"Fairness, Ranking, and Conformal Prediction",1,824,0.0012135922330097086
+ACL,2019,Information Extraction & Summarization,194,824,0.2354368932038835
+ACL,2019,LLM Knowledge & Question Answering,153,824,0.18567961165048544
+ACL,2019,LLM Reasoning and Agentic Tool Use,11,824,0.013349514563106795
+ACL,2019,LLM Safety and Jailbreak Attacks,6,824,0.007281553398058253
+ACL,2019,Machine Translation and Multilingual NLP,220,824,0.2669902912621359
+ACL,2019,Online Learning and Bandits,1,824,0.0012135922330097086
+ACL,2019,Reinforcement Learning Foundations,2,824,0.0024271844660194173
+ACL,2019,Semi-Supervised Learning & Domain Adaptation,5,824,0.006067961165048544
+ACL,2019,Speech and Audio Language Models,8,824,0.009708737864077669
+ACL,2019,Vision-Language Models & Captioning,30,824,0.03640776699029126
+ACL,2019,Visual Recognition and Object Detection,1,824,0.0012135922330097086
+ACL,2020,Adversarial Robustness & ML Security,3,878,0.003416856492027335
+ACL,2020,Bayesian Inference for Dynamical Systems,2,878,0.002277904328018223
+ACL,2020,Causal Inference and Discovery,1,878,0.0011389521640091116
+ACL,2020,Conversational AI and Social Dynamics,181,878,0.2061503416856492
+ACL,2020,Efficient Transfer and Model Reuse,10,878,0.011389521640091117
+ACL,2020,Efficient Transformer LLM Training,36,878,0.04100227790432802
+ACL,2020,"Fairness, Ranking, and Conformal Prediction",2,878,0.002277904328018223
+ACL,2020,Graph Neural Networks and Generation,2,878,0.002277904328018223
+ACL,2020,Human Video Understanding & Motion,2,878,0.002277904328018223
+ACL,2020,Image Generation with Diffusion Models,3,878,0.003416856492027335
+ACL,2020,Information Extraction & Summarization,155,878,0.1765375854214123
+ACL,2020,Kernel and Spectral Methods,2,878,0.002277904328018223
+ACL,2020,LLM Knowledge & Question Answering,157,878,0.1788154897494305
+ACL,2020,LLM Reasoning and Agentic Tool Use,27,878,0.030751708428246014
+ACL,2020,LLM Safety and Jailbreak Attacks,5,878,0.0056947608200455585
+ACL,2020,Machine Translation and Multilingual NLP,224,878,0.255125284738041
+ACL,2020,Reinforcement Learning Foundations,2,878,0.002277904328018223
+ACL,2020,Semi-Supervised Learning & Domain Adaptation,2,878,0.002277904328018223
+ACL,2020,Speech and Audio Language Models,18,878,0.02050113895216401
+ACL,2020,Vision-Language Models & Captioning,41,878,0.04669703872437358
+ACL,2020,Visual Recognition and Object Detection,3,878,0.003416856492027335
+ACL,2021,Adversarial Robustness & ML Security,6,876,0.00684931506849315
+ACL,2021,Bayesian Inference for Dynamical Systems,1,876,0.001141552511415525
+ACL,2021,Conversational AI and Social Dynamics,170,876,0.19406392694063926
+ACL,2021,Deep Learning Theory and Generalization,1,876,0.001141552511415525
+ACL,2021,Efficient Transfer and Model Reuse,9,876,0.010273972602739725
+ACL,2021,Efficient Transformer LLM Training,44,876,0.0502283105022831
+ACL,2021,"Fairness, Ranking, and Conformal Prediction",4,876,0.0045662100456621
+ACL,2021,Graph Neural Networks and Generation,1,876,0.001141552511415525
+ACL,2021,Human Video Understanding & Motion,3,876,0.003424657534246575
+ACL,2021,Information Extraction & Summarization,166,876,0.18949771689497716
+ACL,2021,Kernel and Spectral Methods,3,876,0.003424657534246575
+ACL,2021,LLM Knowledge & Question Answering,180,876,0.2054794520547945
+ACL,2021,LLM Reasoning and Agentic Tool Use,24,876,0.0273972602739726
+ACL,2021,LLM Safety and Jailbreak Attacks,10,876,0.01141552511415525
+ACL,2021,Machine Translation and Multilingual NLP,174,876,0.19863013698630136
+ACL,2021,Online Learning and Bandits,1,876,0.001141552511415525
+ACL,2021,Semi-Supervised Learning & Domain Adaptation,9,876,0.010273972602739725
+ACL,2021,Speech and Audio Language Models,24,876,0.0273972602739726
+ACL,2021,Vision-Language Models & Captioning,45,876,0.05136986301369863
+ACL,2021,Visual Recognition and Object Detection,1,876,0.001141552511415525
+ACL,2022,3D Scene Reconstruction and Geometry,1,1011,0.0009891196834817012
+ACL,2022,Adversarial Robustness & ML Security,10,1011,0.009891196834817012
+ACL,2022,Bayesian Inference for Dynamical Systems,2,1011,0.0019782393669634025
+ACL,2022,Computational Neuroscience & Spiking Networks,1,1011,0.0009891196834817012
+ACL,2022,Conversational AI and Social Dynamics,165,1011,0.1632047477744807
+ACL,2022,Deep Learning Theory and Generalization,3,1011,0.002967359050445104
+ACL,2022,Efficient Transfer and Model Reuse,15,1011,0.01483679525222552
+ACL,2022,Efficient Transformer LLM Training,57,1011,0.05637982195845697
+ACL,2022,"Fairness, Ranking, and Conformal Prediction",1,1011,0.0009891196834817012
+ACL,2022,Federated Learning and Differential Privacy,3,1011,0.002967359050445104
+ACL,2022,Graph Neural Networks and Generation,1,1011,0.0009891196834817012
+ACL,2022,Human Video Understanding & Motion,5,1011,0.004945598417408506
+ACL,2022,Image Generation with Diffusion Models,3,1011,0.002967359050445104
+ACL,2022,Information Extraction & Summarization,138,1011,0.13649851632047477
+ACL,2022,LLM Knowledge & Question Answering,251,1011,0.24826904055390703
+ACL,2022,LLM Reasoning and Agentic Tool Use,55,1011,0.05440158259149357
+ACL,2022,LLM Safety and Jailbreak Attacks,11,1011,0.010880316518298714
+ACL,2022,Machine Translation and Multilingual NLP,176,1011,0.17408506429277942
+ACL,2022,Online Learning and Bandits,3,1011,0.002967359050445104
+ACL,2022,Reinforcement Learning Foundations,7,1011,0.006923837784371909
+ACL,2022,Semi-Supervised Learning & Domain Adaptation,3,1011,0.002967359050445104
+ACL,2022,Speech and Audio Language Models,33,1011,0.032640949554896145
+ACL,2022,Vision-Language Models & Captioning,58,1011,0.057368941641938676
+ACL,2022,Visual Recognition and Object Detection,9,1011,0.008902077151335312
+ACL,2023,3D Scene Reconstruction and Geometry,1,2051,0.00048756704046806434
+ACL,2023,Adversarial Robustness & ML Security,22,2051,0.010726474890297415
+ACL,2023,Causal Inference and Discovery,2,2051,0.0009751340809361287
+ACL,2023,Computational Neuroscience & Spiking Networks,1,2051,0.00048756704046806434
+ACL,2023,Conversational AI and Social Dynamics,371,2051,0.18088737201365188
+ACL,2023,Deep Learning Theory and Generalization,1,2051,0.00048756704046806434
+ACL,2023,Efficient Transfer and Model Reuse,43,2051,0.020965382740126767
+ACL,2023,Efficient Transformer LLM Training,113,2051,0.05509507557289127
+ACL,2023,"Fairness, Ranking, and Conformal Prediction",7,2051,0.0034129692832764505
+ACL,2023,Federated Learning and Differential Privacy,5,2051,0.0024378352023403218
+ACL,2023,Graph Neural Networks and Generation,7,2051,0.0034129692832764505
+ACL,2023,Human Video Understanding & Motion,5,2051,0.0024378352023403218
+ACL,2023,Image Generation with Diffusion Models,8,2051,0.0039005363237445147
+ACL,2023,Image and Video Super-Resolution & Restoration,1,2051,0.00048756704046806434
+ACL,2023,Information Extraction & Summarization,274,2051,0.13359336908824965
+ACL,2023,LLM Knowledge & Question Answering,499,2051,0.24329595319356412
+ACL,2023,LLM Reasoning and Agentic Tool Use,132,2051,0.0643588493417845
+ACL,2023,LLM Safety and Jailbreak Attacks,46,2051,0.02242808386153096
+ACL,2023,Machine Translation and Multilingual NLP,280,2051,0.13651877133105803
+ACL,2023,Online Learning and Bandits,1,2051,0.00048756704046806434
+ACL,2023,Reinforcement Learning Foundations,4,2051,0.0019502681618722574
+ACL,2023,Semi-Supervised Learning & Domain Adaptation,20,2051,0.009751340809361287
+ACL,2023,Speech and Audio Language Models,62,2051,0.03022915650901999
+ACL,2023,Stochastic and Convex Optimization,1,2051,0.00048756704046806434
+ACL,2023,Vision-Language Models & Captioning,140,2051,0.06825938566552901
+ACL,2023,Visual Recognition and Object Detection,5,2051,0.0024378352023403218
+ACL,2024,3D Scene Reconstruction and Geometry,1,2322,0.0004306632213608958
+ACL,2024,Adversarial Robustness & ML Security,49,2322,0.021102497846683894
+ACL,2024,Bayesian Inference for Dynamical Systems,3,2322,0.0012919896640826874
+ACL,2024,Computational Neuroscience & Spiking Networks,3,2322,0.0012919896640826874
+ACL,2024,Conversational AI and Social Dynamics,365,2322,0.15719207579672695
+ACL,2024,Deep Learning Theory and Generalization,1,2322,0.0004306632213608958
+ACL,2024,Efficient Transfer and Model Reuse,23,2322,0.009905254091300603
+ACL,2024,Efficient Transformer LLM Training,160,2322,0.06890611541774333
+ACL,2024,Face Recognition and Modeling,1,2322,0.0004306632213608958
+ACL,2024,"Fairness, Ranking, and Conformal Prediction",6,2322,0.002583979328165375
+ACL,2024,Federated Learning and Differential Privacy,7,2322,0.0030146425495262705
+ACL,2024,Graph Neural Networks and Generation,14,2322,0.006029285099052541
+ACL,2024,Human Video Understanding & Motion,13,2322,0.005598621877691645
+ACL,2024,Image Generation with Diffusion Models,7,2322,0.0030146425495262705
+ACL,2024,Image and Video Super-Resolution & Restoration,1,2322,0.0004306632213608958
+ACL,2024,Information Extraction & Summarization,157,2322,0.06761412575366063
+ACL,2024,Kernel and Spectral Methods,2,2322,0.0008613264427217916
+ACL,2024,LLM Knowledge & Question Answering,563,2322,0.24246339362618433
+ACL,2024,LLM Reasoning and Agentic Tool Use,342,2322,0.14728682170542637
+ACL,2024,LLM Safety and Jailbreak Attacks,82,2322,0.03531438415159346
+ACL,2024,Machine Translation and Multilingual NLP,205,2322,0.08828596037898363
+ACL,2024,Online Learning and Bandits,1,2322,0.0004306632213608958
+ACL,2024,Reinforcement Learning Foundations,7,2322,0.0030146425495262705
+ACL,2024,Semi-Supervised Learning & Domain Adaptation,11,2322,0.004737295434969853
+ACL,2024,Speech and Audio Language Models,92,2322,0.03962101636520241
+ACL,2024,Vision-Language Models & Captioning,198,2322,0.08527131782945736
+ACL,2024,Visual Recognition and Object Detection,8,2322,0.0034453057708871662
+ACL,2025,3D Scene Reconstruction and Geometry,6,3543,0.001693480101608806
+ACL,2025,Adversarial Robustness & ML Security,70,3543,0.019757267852102738
+ACL,2025,Bayesian Inference for Dynamical Systems,3,3543,0.000846740050804403
+ACL,2025,Causal Inference and Discovery,1,3543,0.0002822466836014677
+ACL,2025,Computational Neuroscience & Spiking Networks,3,3543,0.000846740050804403
+ACL,2025,Conversational AI and Social Dynamics,548,3543,0.1546711826136043
+ACL,2025,Efficient Transfer and Model Reuse,30,3543,0.00846740050804403
+ACL,2025,Efficient Transformer LLM Training,272,3543,0.07677109793959921
+ACL,2025,Face Recognition and Modeling,1,3543,0.0002822466836014677
+ACL,2025,"Fairness, Ranking, and Conformal Prediction",9,3543,0.002540220152413209
+ACL,2025,Federated Learning and Differential Privacy,4,3543,0.0011289867344058708
+ACL,2025,Graph Neural Networks and Generation,14,3543,0.003951453570420547
+ACL,2025,Human Video Understanding & Motion,12,3543,0.003386960203217612
+ACL,2025,Image Generation with Diffusion Models,10,3543,0.002822466836014677
+ACL,2025,Image and Video Super-Resolution & Restoration,1,3543,0.0002822466836014677
+ACL,2025,Information Extraction & Summarization,156,3543,0.04403048264182896
+ACL,2025,Kernel and Spectral Methods,2,3543,0.0005644933672029354
+ACL,2025,LLM Knowledge & Question Answering,783,3543,0.2209991532599492
+ACL,2025,LLM Reasoning and Agentic Tool Use,746,3543,0.2105560259666949
+ACL,2025,LLM Safety and Jailbreak Attacks,155,3543,0.043748235958227494
+ACL,2025,Machine Translation and Multilingual NLP,225,3543,0.06350550381033022
+ACL,2025,Object Recognition and Feature Matching,1,3543,0.0002822466836014677
+ACL,2025,Online Learning and Bandits,4,3543,0.0011289867344058708
+ACL,2025,Reinforcement Learning Foundations,20,3543,0.005644933672029354
+ACL,2025,Semi-Supervised Learning & Domain Adaptation,9,3543,0.002540220152413209
+ACL,2025,Speech and Audio Language Models,148,3543,0.04177250917301722
+ACL,2025,Stochastic and Convex Optimization,2,3543,0.0005644933672029354
+ACL,2025,Vision-Language Models & Captioning,303,3543,0.0855207451312447
+ACL,2025,Visual Recognition and Object Detection,5,3543,0.0014112334180073384
+ACL,2026,3D Scene Reconstruction and Geometry,2,2803,0.0007135212272565109
+ACL,2026,Adversarial Robustness & ML Security,76,2803,0.027113806635747414
+ACL,2026,Bayesian Inference for Dynamical Systems,6,2803,0.0021405636817695326
+ACL,2026,Causal Inference and Discovery,4,2803,0.0014270424545130217
+ACL,2026,Computational Neuroscience & Spiking Networks,2,2803,0.0007135212272565109
+ACL,2026,Conversational AI and Social Dynamics,401,2803,0.14306100606493044
+ACL,2026,Efficient Transfer and Model Reuse,14,2803,0.0049946485907955765
+ACL,2026,Efficient Transformer LLM Training,221,2803,0.07884409561184445
+ACL,2026,Face Recognition and Modeling,3,2803,0.0010702818408847663
+ACL,2026,"Fairness, Ranking, and Conformal Prediction",7,2803,0.0024973242953977882
+ACL,2026,Federated Learning and Differential Privacy,7,2803,0.0024973242953977882
+ACL,2026,Graph Neural Networks and Generation,23,2803,0.008205494113449875
+ACL,2026,Human Video Understanding & Motion,11,2803,0.00392436674991081
+ACL,2026,Image Generation with Diffusion Models,9,2803,0.003210845522654299
+ACL,2026,Image and Video Super-Resolution & Restoration,1,2803,0.00035676061362825543
+ACL,2026,Information Extraction & Summarization,76,2803,0.027113806635747414
+ACL,2026,Kernel and Spectral Methods,3,2803,0.0010702818408847663
+ACL,2026,LLM Knowledge & Question Answering,476,2803,0.1698180520870496
+ACL,2026,LLM Reasoning and Agentic Tool Use,746,2803,0.26614341776667855
+ACL,2026,LLM Safety and Jailbreak Attacks,156,2803,0.05565465572600785
+ACL,2026,Machine Translation and Multilingual NLP,87,2803,0.031038173385658223
+ACL,2026,Object Recognition and Feature Matching,3,2803,0.0010702818408847663
+ACL,2026,Online Learning and Bandits,2,2803,0.0007135212272565109
+ACL,2026,Reinforcement Learning Foundations,32,2803,0.011416339636104174
+ACL,2026,Semi-Supervised Learning & Domain Adaptation,10,2803,0.0035676061362825543
+ACL,2026,Speech and Audio Language Models,149,2803,0.053157331430610064
+ACL,2026,Vision-Language Models & Captioning,270,2803,0.09632536567962897
+ACL,2026,Visual Recognition and Object Detection,6,2803,0.0021405636817695326
+CVPR,2005,3D Scene Reconstruction and Geometry,115,526,0.21863117870722434
+CVPR,2005,Bayesian Inference for Dynamical Systems,1,526,0.0019011406844106464
+CVPR,2005,Computational Neuroscience & Spiking Networks,3,526,0.005703422053231939
+CVPR,2005,Conversational AI and Social Dynamics,2,526,0.0038022813688212928
+CVPR,2005,Efficient Transfer and Model Reuse,1,526,0.0019011406844106464
+CVPR,2005,Face Recognition and Modeling,76,526,0.1444866920152091
+CVPR,2005,"Fairness, Ranking, and Conformal Prediction",1,526,0.0019011406844106464
+CVPR,2005,Graph Neural Networks and Generation,3,526,0.005703422053231939
+CVPR,2005,Human Video Understanding & Motion,51,526,0.09695817490494296
+CVPR,2005,Image and Video Super-Resolution & Restoration,32,526,0.060836501901140684
+CVPR,2005,Kernel and Spectral Methods,39,526,0.0741444866920152
+CVPR,2005,LLM Reasoning and Agentic Tool Use,1,526,0.0019011406844106464
+CVPR,2005,Object Recognition and Feature Matching,162,526,0.30798479087452474
+CVPR,2005,Reinforcement Learning Foundations,1,526,0.0019011406844106464
+CVPR,2005,Semi-Supervised Learning & Domain Adaptation,4,526,0.0076045627376425855
+CVPR,2005,Speech and Audio Language Models,4,526,0.0076045627376425855
+CVPR,2005,Vision-Language Models & Captioning,3,526,0.005703422053231939
+CVPR,2005,Visual Recognition and Object Detection,27,526,0.051330798479087454
+CVPR,2006,3D Scene Reconstruction and Geometry,79,327,0.2415902140672783
+CVPR,2006,Bayesian Inference for Dynamical Systems,2,327,0.0061162079510703364
+CVPR,2006,Computational Neuroscience & Spiking Networks,1,327,0.0030581039755351682
+CVPR,2006,Conversational AI and Social Dynamics,1,327,0.0030581039755351682
+CVPR,2006,Face Recognition and Modeling,27,327,0.08256880733944955
+CVPR,2006,Federated Learning and Differential Privacy,1,327,0.0030581039755351682
+CVPR,2006,Graph Neural Networks and Generation,1,327,0.0030581039755351682
+CVPR,2006,Human Video Understanding & Motion,41,327,0.12538226299694188
+CVPR,2006,Image Generation with Diffusion Models,1,327,0.0030581039755351682
+CVPR,2006,Image and Video Super-Resolution & Restoration,14,327,0.04281345565749235
+CVPR,2006,Kernel and Spectral Methods,21,327,0.06422018348623854
+CVPR,2006,Machine Translation and Multilingual NLP,1,327,0.0030581039755351682
+CVPR,2006,Object Recognition and Feature Matching,114,327,0.3486238532110092
+CVPR,2006,Online Learning and Bandits,1,327,0.0030581039755351682
+CVPR,2006,Semi-Supervised Learning & Domain Adaptation,3,327,0.009174311926605505
+CVPR,2006,Vision-Language Models & Captioning,5,327,0.01529051987767584
+CVPR,2006,Visual Recognition and Object Detection,14,327,0.04281345565749235
+CVPR,2011,3D Scene Reconstruction and Geometry,91,440,0.20681818181818182
+CVPR,2011,Bayesian Inference for Dynamical Systems,1,440,0.0022727272727272726
+CVPR,2011,Computational Neuroscience & Spiking Networks,2,440,0.004545454545454545
+CVPR,2011,Efficient Transfer and Model Reuse,2,440,0.004545454545454545
+CVPR,2011,Face Recognition and Modeling,22,440,0.05
+CVPR,2011,"Fairness, Ranking, and Conformal Prediction",2,440,0.004545454545454545
+CVPR,2011,Graph Neural Networks and Generation,2,440,0.004545454545454545
+CVPR,2011,Human Video Understanding & Motion,69,440,0.15681818181818183
+CVPR,2011,Image Generation with Diffusion Models,4,440,0.00909090909090909
+CVPR,2011,Image and Video Super-Resolution & Restoration,34,440,0.07727272727272727
+CVPR,2011,Kernel and Spectral Methods,66,440,0.15
+CVPR,2011,LLM Reasoning and Agentic Tool Use,1,440,0.0022727272727272726
+CVPR,2011,Object Recognition and Feature Matching,85,440,0.19318181818181818
+CVPR,2011,Semi-Supervised Learning & Domain Adaptation,10,440,0.022727272727272728
+CVPR,2011,Speech and Audio Language Models,1,440,0.0022727272727272726
+CVPR,2011,Stochastic and Convex Optimization,1,440,0.0022727272727272726
+CVPR,2011,Vision-Language Models & Captioning,10,440,0.022727272727272728
+CVPR,2011,Visual Recognition and Object Detection,37,440,0.08409090909090909
+CVPR,2012,3D Scene Reconstruction and Geometry,1,4,0.25
+CVPR,2012,"Fairness, Ranking, and Conformal Prediction",1,4,0.25
+CVPR,2012,Human Video Understanding & Motion,1,4,0.25
+CVPR,2012,Object Recognition and Feature Matching,1,4,0.25
+CVPR,2014,3D Scene Reconstruction and Geometry,14,86,0.16279069767441862
+CVPR,2014,Bayesian Inference for Dynamical Systems,1,86,0.011627906976744186
+CVPR,2014,Conversational AI and Social Dynamics,1,86,0.011627906976744186
+CVPR,2014,Efficient Transfer and Model Reuse,6,86,0.06976744186046512
+CVPR,2014,Face Recognition and Modeling,3,86,0.03488372093023256
+CVPR,2014,Graph Neural Networks and Generation,1,86,0.011627906976744186
+CVPR,2014,Human Video Understanding & Motion,18,86,0.20930232558139536
+CVPR,2014,Image and Video Super-Resolution & Restoration,1,86,0.011627906976744186
+CVPR,2014,Kernel and Spectral Methods,4,86,0.046511627906976744
+CVPR,2014,Object Recognition and Feature Matching,7,86,0.08139534883720931
+CVPR,2014,Reinforcement Learning Foundations,3,86,0.03488372093023256
+CVPR,2014,Semi-Supervised Learning & Domain Adaptation,1,86,0.011627906976744186
+CVPR,2014,Vision-Language Models & Captioning,5,86,0.05813953488372093
+CVPR,2014,Visual Recognition and Object Detection,21,86,0.2441860465116279
+CVPR,2015,3D Scene Reconstruction and Geometry,146,725,0.2013793103448276
+CVPR,2015,Adversarial Robustness & ML Security,3,725,0.004137931034482759
+CVPR,2015,Bayesian Inference for Dynamical Systems,3,725,0.004137931034482759
+CVPR,2015,Computational Neuroscience & Spiking Networks,3,725,0.004137931034482759
+CVPR,2015,Conversational AI and Social Dynamics,2,725,0.002758620689655172
+CVPR,2015,Deep Learning Theory and Generalization,2,725,0.002758620689655172
+CVPR,2015,Efficient Transfer and Model Reuse,13,725,0.01793103448275862
+CVPR,2015,Face Recognition and Modeling,37,725,0.05103448275862069
+CVPR,2015,"Fairness, Ranking, and Conformal Prediction",5,725,0.006896551724137931
+CVPR,2015,Graph Neural Networks and Generation,7,725,0.009655172413793104
+CVPR,2015,Human Video Understanding & Motion,112,725,0.15448275862068966
+CVPR,2015,Image Generation with Diffusion Models,2,725,0.002758620689655172
+CVPR,2015,Image and Video Super-Resolution & Restoration,51,725,0.0703448275862069
+CVPR,2015,Kernel and Spectral Methods,67,725,0.09241379310344827
+CVPR,2015,LLM Knowledge & Question Answering,1,725,0.001379310344827586
+CVPR,2015,Object Recognition and Feature Matching,87,725,0.12
+CVPR,2015,Online Learning and Bandits,1,725,0.001379310344827586
+CVPR,2015,Semi-Supervised Learning & Domain Adaptation,14,725,0.019310344827586208
+CVPR,2015,Speech and Audio Language Models,2,725,0.002758620689655172
+CVPR,2015,Vision-Language Models & Captioning,44,725,0.060689655172413794
+CVPR,2015,Visual Recognition and Object Detection,123,725,0.1696551724137931
+CVPR,2016,3D Scene Reconstruction and Geometry,158,721,0.21914008321775313
+CVPR,2016,Adversarial Robustness & ML Security,1,721,0.0013869625520110957
+CVPR,2016,Bayesian Inference for Dynamical Systems,6,721,0.008321775312066574
+CVPR,2016,Causal Inference and Discovery,1,721,0.0013869625520110957
+CVPR,2016,Computational Neuroscience & Spiking Networks,4,721,0.005547850208044383
+CVPR,2016,Conversational AI and Social Dynamics,1,721,0.0013869625520110957
+CVPR,2016,Deep Learning Theory and Generalization,4,721,0.005547850208044383
+CVPR,2016,Efficient Transfer and Model Reuse,24,721,0.033287101248266296
+CVPR,2016,Efficient Transformer LLM Training,1,721,0.0013869625520110957
+CVPR,2016,Face Recognition and Modeling,37,721,0.05131761442441054
+CVPR,2016,Graph Neural Networks and Generation,6,721,0.008321775312066574
+CVPR,2016,Human Video Understanding & Motion,129,721,0.17891816920943135
+CVPR,2016,Image Generation with Diffusion Models,20,721,0.027739251040221916
+CVPR,2016,Image and Video Super-Resolution & Restoration,37,721,0.05131761442441054
+CVPR,2016,Kernel and Spectral Methods,57,721,0.07905686546463246
+CVPR,2016,Object Recognition and Feature Matching,54,721,0.07489597780859916
+CVPR,2016,Reinforcement Learning Foundations,1,721,0.0013869625520110957
+CVPR,2016,Semi-Supervised Learning & Domain Adaptation,16,721,0.022191400832177532
+CVPR,2016,Speech and Audio Language Models,3,721,0.004160887656033287
+CVPR,2016,Stochastic and Convex Optimization,1,721,0.0013869625520110957
+CVPR,2016,Vision-Language Models & Captioning,49,721,0.06796116504854369
+CVPR,2016,Visual Recognition and Object Detection,111,721,0.1539528432732316
+CVPR,2017,3D Scene Reconstruction and Geometry,103,580,0.17758620689655172
+CVPR,2017,Adversarial Robustness & ML Security,3,580,0.005172413793103448
+CVPR,2017,Bayesian Inference for Dynamical Systems,5,580,0.008620689655172414
+CVPR,2017,Computational Neuroscience & Spiking Networks,2,580,0.0034482758620689655
+CVPR,2017,Conversational AI and Social Dynamics,1,580,0.0017241379310344827
+CVPR,2017,Deep Learning Theory and Generalization,3,580,0.005172413793103448
+CVPR,2017,Efficient Transfer and Model Reuse,15,580,0.02586206896551724
+CVPR,2017,Face Recognition and Modeling,34,580,0.05862068965517241
+CVPR,2017,"Fairness, Ranking, and Conformal Prediction",4,580,0.006896551724137931
+CVPR,2017,Graph Neural Networks and Generation,4,580,0.006896551724137931
+CVPR,2017,Human Video Understanding & Motion,117,580,0.20172413793103447
+CVPR,2017,Image Generation with Diffusion Models,10,580,0.017241379310344827
+CVPR,2017,Image and Video Super-Resolution & Restoration,43,580,0.07413793103448275
+CVPR,2017,Kernel and Spectral Methods,42,580,0.07241379310344828
+CVPR,2017,Machine Translation and Multilingual NLP,1,580,0.0017241379310344827
+CVPR,2017,Object Recognition and Feature Matching,36,580,0.06206896551724138
+CVPR,2017,Reinforcement Learning Foundations,1,580,0.0017241379310344827
+CVPR,2017,Semi-Supervised Learning & Domain Adaptation,11,580,0.01896551724137931
+CVPR,2017,Speech and Audio Language Models,1,580,0.0017241379310344827
+CVPR,2017,Stochastic and Convex Optimization,3,580,0.005172413793103448
+CVPR,2017,Vision-Language Models & Captioning,50,580,0.08620689655172414
+CVPR,2017,Visual Recognition and Object Detection,91,580,0.15689655172413794
+CVPR,2018,3D Scene Reconstruction and Geometry,60,359,0.1671309192200557
+CVPR,2018,Adversarial Robustness & ML Security,19,359,0.052924791086350974
+CVPR,2018,Bayesian Inference for Dynamical Systems,6,359,0.016713091922005572
+CVPR,2018,Conversational AI and Social Dynamics,1,359,0.002785515320334262
+CVPR,2018,Deep Learning Theory and Generalization,9,359,0.025069637883008356
+CVPR,2018,Efficient Transfer and Model Reuse,35,359,0.09749303621169916
+CVPR,2018,Face Recognition and Modeling,13,359,0.036211699164345405
+CVPR,2018,"Fairness, Ranking, and Conformal Prediction",2,359,0.005571030640668524
+CVPR,2018,Federated Learning and Differential Privacy,1,359,0.002785515320334262
+CVPR,2018,Human Video Understanding & Motion,61,359,0.16991643454038996
+CVPR,2018,Image Generation with Diffusion Models,18,359,0.05013927576601671
+CVPR,2018,Image and Video Super-Resolution & Restoration,22,359,0.06128133704735376
+CVPR,2018,Kernel and Spectral Methods,5,359,0.013927576601671309
+CVPR,2018,Object Recognition and Feature Matching,8,359,0.022284122562674095
+CVPR,2018,Reinforcement Learning Foundations,6,359,0.016713091922005572
+CVPR,2018,Semi-Supervised Learning & Domain Adaptation,8,359,0.022284122562674095
+CVPR,2018,Speech and Audio Language Models,2,359,0.005571030640668524
+CVPR,2018,Vision-Language Models & Captioning,43,359,0.11977715877437325
+CVPR,2018,Visual Recognition and Object Detection,40,359,0.11142061281337047
+CVPR,2019,3D Scene Reconstruction and Geometry,252,1316,0.19148936170212766
+CVPR,2019,Adversarial Robustness & ML Security,43,1316,0.03267477203647416
+CVPR,2019,Bayesian Inference for Dynamical Systems,9,1316,0.006838905775075988
+CVPR,2019,Conversational AI and Social Dynamics,4,1316,0.00303951367781155
+CVPR,2019,Deep Learning Theory and Generalization,17,1316,0.012917933130699088
+CVPR,2019,Efficient Transfer and Model Reuse,82,1316,0.06231003039513678
+CVPR,2019,Efficient Transformer LLM Training,1,1316,0.0007598784194528875
+CVPR,2019,Face Recognition and Modeling,62,1316,0.04711246200607903
+CVPR,2019,"Fairness, Ranking, and Conformal Prediction",3,1316,0.0022796352583586625
+CVPR,2019,Federated Learning and Differential Privacy,2,1316,0.001519756838905775
+CVPR,2019,Graph Neural Networks and Generation,12,1316,0.00911854103343465
+CVPR,2019,Human Video Understanding & Motion,211,1316,0.16033434650455927
+CVPR,2019,Image Generation with Diffusion Models,84,1316,0.06382978723404255
+CVPR,2019,Image and Video Super-Resolution & Restoration,106,1316,0.08054711246200608
+CVPR,2019,Kernel and Spectral Methods,22,1316,0.016717325227963525
+CVPR,2019,LLM Reasoning and Agentic Tool Use,3,1316,0.0022796352583586625
+CVPR,2019,Object Recognition and Feature Matching,25,1316,0.018996960486322188
+CVPR,2019,Reinforcement Learning Foundations,12,1316,0.00911854103343465
+CVPR,2019,Semi-Supervised Learning & Domain Adaptation,74,1316,0.05623100303951368
+CVPR,2019,Speech and Audio Language Models,6,1316,0.004559270516717325
+CVPR,2019,Stochastic and Convex Optimization,4,1316,0.00303951367781155
+CVPR,2019,Vision-Language Models & Captioning,82,1316,0.06231003039513678
+CVPR,2019,Visual Recognition and Object Detection,200,1316,0.1519756838905775
+CVPR,2020,3D Scene Reconstruction and Geometry,318,1510,0.21059602649006623
+CVPR,2020,Adversarial Robustness & ML Security,58,1510,0.038410596026490065
+CVPR,2020,Bayesian Inference for Dynamical Systems,12,1510,0.007947019867549669
+CVPR,2020,Causal Inference and Discovery,1,1510,0.0006622516556291391
+CVPR,2020,Computational Neuroscience & Spiking Networks,4,1510,0.0026490066225165563
+CVPR,2020,Conversational AI and Social Dynamics,3,1510,0.001986754966887417
+CVPR,2020,Deep Learning Theory and Generalization,20,1510,0.013245033112582781
+CVPR,2020,Efficient Transfer and Model Reuse,104,1510,0.06887417218543046
+CVPR,2020,Efficient Transformer LLM Training,2,1510,0.0013245033112582781
+CVPR,2020,Face Recognition and Modeling,70,1510,0.046357615894039736
+CVPR,2020,"Fairness, Ranking, and Conformal Prediction",6,1510,0.003973509933774834
+CVPR,2020,Federated Learning and Differential Privacy,7,1510,0.004635761589403974
+CVPR,2020,Graph Neural Networks and Generation,15,1510,0.009933774834437087
+CVPR,2020,Human Video Understanding & Motion,246,1510,0.1629139072847682
+CVPR,2020,Image Generation with Diffusion Models,80,1510,0.052980132450331126
+CVPR,2020,Image and Video Super-Resolution & Restoration,122,1510,0.08079470198675497
+CVPR,2020,Kernel and Spectral Methods,12,1510,0.007947019867549669
+CVPR,2020,LLM Knowledge & Question Answering,2,1510,0.0013245033112582781
+CVPR,2020,LLM Reasoning and Agentic Tool Use,1,1510,0.0006622516556291391
+CVPR,2020,Object Recognition and Feature Matching,35,1510,0.023178807947019868
+CVPR,2020,Reinforcement Learning Foundations,9,1510,0.005960264900662252
+CVPR,2020,Semi-Supervised Learning & Domain Adaptation,74,1510,0.04900662251655629
+CVPR,2020,Speech and Audio Language Models,10,1510,0.006622516556291391
+CVPR,2020,Stochastic and Convex Optimization,4,1510,0.0026490066225165563
+CVPR,2020,Vision-Language Models & Captioning,93,1510,0.06158940397350993
+CVPR,2020,Visual Recognition and Object Detection,202,1510,0.1337748344370861
+CVPR,2021,3D Scene Reconstruction and Geometry,359,1789,0.20067076579094467
+CVPR,2021,Adversarial Robustness & ML Security,50,1789,0.027948574622694244
+CVPR,2021,Bayesian Inference for Dynamical Systems,9,1789,0.005030743432084964
+CVPR,2021,Causal Inference and Discovery,4,1789,0.0022358859698155395
+CVPR,2021,Computational Neuroscience & Spiking Networks,3,1789,0.0016769144773616546
+CVPR,2021,Conversational AI and Social Dynamics,6,1789,0.003353828954723309
+CVPR,2021,Deep Learning Theory and Generalization,22,1789,0.012297372833985467
+CVPR,2021,Efficient Transfer and Model Reuse,94,1789,0.05254332029066518
+CVPR,2021,Efficient Transformer LLM Training,5,1789,0.002794857462269424
+CVPR,2021,Face Recognition and Modeling,78,1789,0.043599776411403016
+CVPR,2021,"Fairness, Ranking, and Conformal Prediction",5,1789,0.002794857462269424
+CVPR,2021,Federated Learning and Differential Privacy,9,1789,0.005030743432084964
+CVPR,2021,Graph Neural Networks and Generation,9,1789,0.005030743432084964
+CVPR,2021,Human Video Understanding & Motion,290,1789,0.1621017328116266
+CVPR,2021,Image Generation with Diffusion Models,117,1789,0.06539966461710453
+CVPR,2021,Image and Video Super-Resolution & Restoration,136,1789,0.07602012297372834
+CVPR,2021,Kernel and Spectral Methods,22,1789,0.012297372833985467
+CVPR,2021,LLM Knowledge & Question Answering,3,1789,0.0016769144773616546
+CVPR,2021,Object Recognition and Feature Matching,28,1789,0.015651201788708775
+CVPR,2021,Reinforcement Learning Foundations,14,1789,0.007825600894354388
+CVPR,2021,Semi-Supervised Learning & Domain Adaptation,109,1789,0.06092789267747345
+CVPR,2021,Speech and Audio Language Models,26,1789,0.014533258803801007
+CVPR,2021,Stochastic and Convex Optimization,5,1789,0.002794857462269424
+CVPR,2021,Vision-Language Models & Captioning,132,1789,0.0737842370039128
+CVPR,2021,Visual Recognition and Object Detection,254,1789,0.14197875908328675
+CVPR,2022,3D Scene Reconstruction and Geometry,465,2077,0.22388059701492538
+CVPR,2022,Adversarial Robustness & ML Security,72,2077,0.03466538276360135
+CVPR,2022,Bayesian Inference for Dynamical Systems,10,2077,0.004814636494944632
+CVPR,2022,Causal Inference and Discovery,4,2077,0.0019258545979778526
+CVPR,2022,Computational Neuroscience & Spiking Networks,6,2077,0.002888781896966779
+CVPR,2022,Conversational AI and Social Dynamics,4,2077,0.0019258545979778526
+CVPR,2022,Deep Learning Theory and Generalization,19,2077,0.0091478093403948
+CVPR,2022,Efficient Transfer and Model Reuse,117,2077,0.05633124699085219
+CVPR,2022,Efficient Transformer LLM Training,3,2077,0.0014443909484833895
+CVPR,2022,Face Recognition and Modeling,75,2077,0.036109773712084736
+CVPR,2022,"Fairness, Ranking, and Conformal Prediction",10,2077,0.004814636494944632
+CVPR,2022,Federated Learning and Differential Privacy,24,2077,0.011555127587867116
+CVPR,2022,Graph Neural Networks and Generation,9,2077,0.004333172845450169
+CVPR,2022,Human Video Understanding & Motion,304,2077,0.1463649494463168
+CVPR,2022,Image Generation with Diffusion Models,136,2077,0.065479056331247
+CVPR,2022,Image and Video Super-Resolution & Restoration,127,2077,0.061145883485796824
+CVPR,2022,Kernel and Spectral Methods,14,2077,0.006740491092922484
+CVPR,2022,LLM Reasoning and Agentic Tool Use,2,2077,0.0009629272989889263
+CVPR,2022,Machine Translation and Multilingual NLP,1,2077,0.00048146364949446316
+CVPR,2022,Object Recognition and Feature Matching,37,2077,0.01781415503129514
+CVPR,2022,Online Learning and Bandits,1,2077,0.00048146364949446316
+CVPR,2022,Reinforcement Learning Foundations,26,2077,0.012518054886856042
+CVPR,2022,Semi-Supervised Learning & Domain Adaptation,100,2077,0.04814636494944632
+CVPR,2022,Speech and Audio Language Models,36,2077,0.017332691381800675
+CVPR,2022,Stochastic and Convex Optimization,4,2077,0.0019258545979778526
+CVPR,2022,Vision-Language Models & Captioning,171,2077,0.08233028406355321
+CVPR,2022,Visual Recognition and Object Detection,300,2077,0.14443909484833894
+CVPR,2023,3D Scene Reconstruction and Geometry,686,2672,0.25673652694610777
+CVPR,2023,Adversarial Robustness & ML Security,81,2672,0.03031437125748503
+CVPR,2023,Bayesian Inference for Dynamical Systems,7,2672,0.002619760479041916
+CVPR,2023,Causal Inference and Discovery,4,2672,0.0014970059880239522
+CVPR,2023,Computational Neuroscience & Spiking Networks,8,2672,0.0029940119760479044
+CVPR,2023,Conversational AI and Social Dynamics,10,2672,0.0037425149700598802
+CVPR,2023,Deep Learning Theory and Generalization,21,2672,0.007859281437125748
+CVPR,2023,Efficient Transfer and Model Reuse,127,2672,0.04752994011976048
+CVPR,2023,Efficient Transformer LLM Training,7,2672,0.002619760479041916
+CVPR,2023,Face Recognition and Modeling,102,2672,0.03817365269461078
+CVPR,2023,"Fairness, Ranking, and Conformal Prediction",7,2672,0.002619760479041916
+CVPR,2023,Federated Learning and Differential Privacy,36,2672,0.01347305389221557
+CVPR,2023,Graph Neural Networks and Generation,8,2672,0.0029940119760479044
+CVPR,2023,Human Video Understanding & Motion,343,2672,0.12836826347305388
+CVPR,2023,Image Generation with Diffusion Models,200,2672,0.0748502994011976
+CVPR,2023,Image and Video Super-Resolution & Restoration,180,2672,0.06736526946107785
+CVPR,2023,Kernel and Spectral Methods,18,2672,0.006736526946107785
+CVPR,2023,LLM Knowledge & Question Answering,4,2672,0.0014970059880239522
+CVPR,2023,LLM Reasoning and Agentic Tool Use,4,2672,0.0014970059880239522
+CVPR,2023,Object Recognition and Feature Matching,32,2672,0.011976047904191617
+CVPR,2023,Online Learning and Bandits,1,2672,0.00037425149700598805
+CVPR,2023,Reinforcement Learning Foundations,34,2672,0.012724550898203593
+CVPR,2023,Semi-Supervised Learning & Domain Adaptation,113,2672,0.04229041916167665
+CVPR,2023,Speech and Audio Language Models,62,2672,0.023203592814371257
+CVPR,2023,Stochastic and Convex Optimization,6,2672,0.002245508982035928
+CVPR,2023,Vision-Language Models & Captioning,258,2672,0.09655688622754491
+CVPR,2023,Visual Recognition and Object Detection,313,2672,0.11714071856287425
+CVPR,2024,3D Scene Reconstruction and Geometry,673,2756,0.2441944847605225
+CVPR,2024,Adversarial Robustness & ML Security,94,2756,0.034107402031930335
+CVPR,2024,Bayesian Inference for Dynamical Systems,4,2756,0.001451378809869376
+CVPR,2024,Computational Neuroscience & Spiking Networks,17,2756,0.006168359941944848
+CVPR,2024,Conversational AI and Social Dynamics,8,2756,0.002902757619738752
+CVPR,2024,Deep Learning Theory and Generalization,20,2756,0.00725689404934688
+CVPR,2024,Efficient Transfer and Model Reuse,105,2756,0.038098693759071114
+CVPR,2024,Efficient Transformer LLM Training,18,2756,0.006531204644412192
+CVPR,2024,Face Recognition and Modeling,93,2756,0.03374455732946299
+CVPR,2024,"Fairness, Ranking, and Conformal Prediction",7,2756,0.0025399129172714078
+CVPR,2024,Federated Learning and Differential Privacy,29,2756,0.010522496371552975
+CVPR,2024,Graph Neural Networks and Generation,9,2756,0.003265602322206096
+CVPR,2024,Human Video Understanding & Motion,331,2756,0.12010159651669086
+CVPR,2024,Image Generation with Diffusion Models,250,2756,0.09071117561683599
+CVPR,2024,Image and Video Super-Resolution & Restoration,219,2756,0.07946298984034833
+CVPR,2024,Kernel and Spectral Methods,13,2756,0.0047169811320754715
+CVPR,2024,LLM Knowledge & Question Answering,4,2756,0.001451378809869376
+CVPR,2024,LLM Reasoning and Agentic Tool Use,8,2756,0.002902757619738752
+CVPR,2024,LLM Safety and Jailbreak Attacks,1,2756,0.000362844702467344
+CVPR,2024,Object Recognition and Feature Matching,35,2756,0.01269956458635704
+CVPR,2024,Reinforcement Learning Foundations,44,2756,0.015965166908563134
+CVPR,2024,Semi-Supervised Learning & Domain Adaptation,87,2756,0.031567489114658925
+CVPR,2024,Speech and Audio Language Models,66,2756,0.023947750362844702
+CVPR,2024,Stochastic and Convex Optimization,2,2756,0.000725689404934688
+CVPR,2024,Vision-Language Models & Captioning,344,2756,0.12481857764876633
+CVPR,2024,Visual Recognition and Object Detection,275,2756,0.0997822931785196
+CVPR,2025,3D Scene Reconstruction and Geometry,465,1930,0.24093264248704663
+CVPR,2025,Adversarial Robustness & ML Security,64,1930,0.03316062176165803
+CVPR,2025,Bayesian Inference for Dynamical Systems,7,1930,0.003626943005181347
+CVPR,2025,Computational Neuroscience & Spiking Networks,14,1930,0.007253886010362694
+CVPR,2025,Conversational AI and Social Dynamics,9,1930,0.00466321243523316
+CVPR,2025,Deep Learning Theory and Generalization,14,1930,0.007253886010362694
+CVPR,2025,Efficient Transfer and Model Reuse,78,1930,0.04041450777202073
+CVPR,2025,Efficient Transformer LLM Training,14,1930,0.007253886010362694
+CVPR,2025,Face Recognition and Modeling,53,1930,0.027461139896373058
+CVPR,2025,"Fairness, Ranking, and Conformal Prediction",6,1930,0.0031088082901554403
+CVPR,2025,Federated Learning and Differential Privacy,18,1930,0.00932642487046632
+CVPR,2025,Graph Neural Networks and Generation,9,1930,0.00466321243523316
+CVPR,2025,Human Video Understanding & Motion,216,1930,0.11191709844559586
+CVPR,2025,Image Generation with Diffusion Models,160,1930,0.08290155440414508
+CVPR,2025,Image and Video Super-Resolution & Restoration,138,1930,0.07150259067357513
+CVPR,2025,Information Extraction & Summarization,1,1930,0.0005181347150259067
+CVPR,2025,Kernel and Spectral Methods,20,1930,0.010362694300518135
+CVPR,2025,LLM Reasoning and Agentic Tool Use,10,1930,0.0051813471502590676
+CVPR,2025,LLM Safety and Jailbreak Attacks,1,1930,0.0005181347150259067
+CVPR,2025,Object Recognition and Feature Matching,30,1930,0.015544041450777202
+CVPR,2025,Online Learning and Bandits,1,1930,0.0005181347150259067
+CVPR,2025,Reinforcement Learning Foundations,46,1930,0.02383419689119171
+CVPR,2025,Semi-Supervised Learning & Domain Adaptation,65,1930,0.03367875647668394
+CVPR,2025,Speech and Audio Language Models,58,1930,0.03005181347150259
+CVPR,2025,Stochastic and Convex Optimization,3,1930,0.0015544041450777201
+CVPR,2025,Vision-Language Models & Captioning,233,1930,0.12072538860103627
+CVPR,2025,Visual Recognition and Object Detection,197,1930,0.10207253886010363
+ICML,2004,3D Scene Reconstruction and Geometry,1,124,0.008064516129032258
+ICML,2004,Bayesian Inference for Dynamical Systems,3,124,0.024193548387096774
+ICML,2004,Causal Inference and Discovery,1,124,0.008064516129032258
+ICML,2004,Conversational AI and Social Dynamics,1,124,0.008064516129032258
+ICML,2004,"Fairness, Ranking, and Conformal Prediction",13,124,0.10483870967741936
+ICML,2004,Federated Learning and Differential Privacy,1,124,0.008064516129032258
+ICML,2004,Graph Neural Networks and Generation,4,124,0.03225806451612903
+ICML,2004,Human Video Understanding & Motion,2,124,0.016129032258064516
+ICML,2004,Information Extraction & Summarization,2,124,0.016129032258064516
+ICML,2004,Kernel and Spectral Methods,64,124,0.5161290322580645
+ICML,2004,LLM Reasoning and Agentic Tool Use,3,124,0.024193548387096774
+ICML,2004,Machine Translation and Multilingual NLP,5,124,0.04032258064516129
+ICML,2004,Online Learning and Bandits,1,124,0.008064516129032258
+ICML,2004,Reinforcement Learning Foundations,15,124,0.12096774193548387
+ICML,2004,Semi-Supervised Learning & Domain Adaptation,4,124,0.03225806451612903
+ICML,2004,Stochastic and Convex Optimization,4,124,0.03225806451612903
+ICML,2005,3D Scene Reconstruction and Geometry,1,149,0.006711409395973154
+ICML,2005,Bayesian Inference for Dynamical Systems,10,149,0.06711409395973154
+ICML,2005,Causal Inference and Discovery,2,149,0.013422818791946308
+ICML,2005,Computational Neuroscience & Spiking Networks,1,149,0.006711409395973154
+ICML,2005,Efficient Transfer and Model Reuse,1,149,0.006711409395973154
+ICML,2005,"Fairness, Ranking, and Conformal Prediction",11,149,0.0738255033557047
+ICML,2005,Graph Neural Networks and Generation,10,149,0.06711409395973154
+ICML,2005,Human Video Understanding & Motion,1,149,0.006711409395973154
+ICML,2005,Information Extraction & Summarization,11,149,0.0738255033557047
+ICML,2005,Kernel and Spectral Methods,62,149,0.4161073825503356
+ICML,2005,LLM Knowledge & Question Answering,3,149,0.020134228187919462
+ICML,2005,Machine Translation and Multilingual NLP,3,149,0.020134228187919462
+ICML,2005,Object Recognition and Feature Matching,4,149,0.026845637583892617
+ICML,2005,Online Learning and Bandits,3,149,0.020134228187919462
+ICML,2005,Reinforcement Learning Foundations,19,149,0.12751677852348994
+ICML,2005,Semi-Supervised Learning & Domain Adaptation,4,149,0.026845637583892617
+ICML,2005,Speech and Audio Language Models,1,149,0.006711409395973154
+ICML,2005,Stochastic and Convex Optimization,1,149,0.006711409395973154
+ICML,2005,Visual Recognition and Object Detection,1,149,0.006711409395973154
+ICML,2006,Bayesian Inference for Dynamical Systems,7,151,0.046357615894039736
+ICML,2006,Computational Neuroscience & Spiking Networks,4,151,0.026490066225165563
+ICML,2006,Deep Learning Theory and Generalization,2,151,0.013245033112582781
+ICML,2006,"Fairness, Ranking, and Conformal Prediction",12,151,0.07947019867549669
+ICML,2006,Federated Learning and Differential Privacy,1,151,0.006622516556291391
+ICML,2006,Graph Neural Networks and Generation,4,151,0.026490066225165563
+ICML,2006,Human Video Understanding & Motion,1,151,0.006622516556291391
+ICML,2006,Image and Video Super-Resolution & Restoration,1,151,0.006622516556291391
+ICML,2006,Information Extraction & Summarization,7,151,0.046357615894039736
+ICML,2006,Kernel and Spectral Methods,69,151,0.45695364238410596
+ICML,2006,LLM Reasoning and Agentic Tool Use,1,151,0.006622516556291391
+ICML,2006,Machine Translation and Multilingual NLP,2,151,0.013245033112582781
+ICML,2006,Object Recognition and Feature Matching,2,151,0.013245033112582781
+ICML,2006,Online Learning and Bandits,3,151,0.019867549668874173
+ICML,2006,Reinforcement Learning Foundations,24,151,0.15894039735099338
+ICML,2006,Semi-Supervised Learning & Domain Adaptation,5,151,0.033112582781456956
+ICML,2006,Speech and Audio Language Models,1,151,0.006622516556291391
+ICML,2006,Stochastic and Convex Optimization,2,151,0.013245033112582781
+ICML,2006,Vision-Language Models & Captioning,2,151,0.013245033112582781
+ICML,2006,Visual Recognition and Object Detection,1,151,0.006622516556291391
+ICML,2007,3D Scene Reconstruction and Geometry,2,159,0.012578616352201259
+ICML,2007,Bayesian Inference for Dynamical Systems,10,159,0.06289308176100629
+ICML,2007,Causal Inference and Discovery,3,159,0.018867924528301886
+ICML,2007,Conversational AI and Social Dynamics,1,159,0.006289308176100629
+ICML,2007,Deep Learning Theory and Generalization,2,159,0.012578616352201259
+ICML,2007,Efficient Transfer and Model Reuse,3,159,0.018867924528301886
+ICML,2007,"Fairness, Ranking, and Conformal Prediction",9,159,0.05660377358490566
+ICML,2007,Federated Learning and Differential Privacy,1,159,0.006289308176100629
+ICML,2007,Graph Neural Networks and Generation,7,159,0.0440251572327044
+ICML,2007,Human Video Understanding & Motion,1,159,0.006289308176100629
+ICML,2007,Image and Video Super-Resolution & Restoration,1,159,0.006289308176100629
+ICML,2007,Information Extraction & Summarization,3,159,0.018867924528301886
+ICML,2007,Kernel and Spectral Methods,75,159,0.4716981132075472
+ICML,2007,LLM Knowledge & Question Answering,1,159,0.006289308176100629
+ICML,2007,Machine Translation and Multilingual NLP,6,159,0.03773584905660377
+ICML,2007,Object Recognition and Feature Matching,2,159,0.012578616352201259
+ICML,2007,Online Learning and Bandits,4,159,0.025157232704402517
+ICML,2007,Reinforcement Learning Foundations,13,159,0.08176100628930817
+ICML,2007,Semi-Supervised Learning & Domain Adaptation,7,159,0.0440251572327044
+ICML,2007,Speech and Audio Language Models,2,159,0.012578616352201259
+ICML,2007,Stochastic and Convex Optimization,6,159,0.03773584905660377
+ICML,2008,3D Scene Reconstruction and Geometry,1,172,0.005813953488372093
+ICML,2008,Bayesian Inference for Dynamical Systems,16,172,0.09302325581395349
+ICML,2008,Causal Inference and Discovery,2,172,0.011627906976744186
+ICML,2008,Efficient Transfer and Model Reuse,2,172,0.011627906976744186
+ICML,2008,Efficient Transformer LLM Training,1,172,0.005813953488372093
+ICML,2008,"Fairness, Ranking, and Conformal Prediction",14,172,0.08139534883720931
+ICML,2008,Federated Learning and Differential Privacy,1,172,0.005813953488372093
+ICML,2008,Graph Neural Networks and Generation,5,172,0.029069767441860465
+ICML,2008,Human Video Understanding & Motion,1,172,0.005813953488372093
+ICML,2008,Information Extraction & Summarization,4,172,0.023255813953488372
+ICML,2008,Kernel and Spectral Methods,72,172,0.4186046511627907
+ICML,2008,LLM Knowledge & Question Answering,1,172,0.005813953488372093
+ICML,2008,LLM Reasoning and Agentic Tool Use,3,172,0.01744186046511628
+ICML,2008,Machine Translation and Multilingual NLP,2,172,0.011627906976744186
+ICML,2008,Object Recognition and Feature Matching,1,172,0.005813953488372093
+ICML,2008,Online Learning and Bandits,6,172,0.03488372093023256
+ICML,2008,Reinforcement Learning Foundations,20,172,0.11627906976744186
+ICML,2008,Semi-Supervised Learning & Domain Adaptation,8,172,0.046511627906976744
+ICML,2008,Speech and Audio Language Models,6,172,0.03488372093023256
+ICML,2008,Stochastic and Convex Optimization,4,172,0.023255813953488372
+ICML,2008,Visual Recognition and Object Detection,2,172,0.011627906976744186
+ICML,2009,Adversarial Robustness & ML Security,1,190,0.005263157894736842
+ICML,2009,Bayesian Inference for Dynamical Systems,14,190,0.07368421052631578
+ICML,2009,Causal Inference and Discovery,6,190,0.031578947368421054
+ICML,2009,Computational Neuroscience & Spiking Networks,1,190,0.005263157894736842
+ICML,2009,Conversational AI and Social Dynamics,4,190,0.021052631578947368
+ICML,2009,Deep Learning Theory and Generalization,2,190,0.010526315789473684
+ICML,2009,Face Recognition and Modeling,1,190,0.005263157894736842
+ICML,2009,"Fairness, Ranking, and Conformal Prediction",14,190,0.07368421052631578
+ICML,2009,Graph Neural Networks and Generation,7,190,0.03684210526315789
+ICML,2009,Human Video Understanding & Motion,5,190,0.02631578947368421
+ICML,2009,Information Extraction & Summarization,9,190,0.04736842105263158
+ICML,2009,Kernel and Spectral Methods,62,190,0.3263157894736842
+ICML,2009,LLM Safety and Jailbreak Attacks,1,190,0.005263157894736842
+ICML,2009,Machine Translation and Multilingual NLP,6,190,0.031578947368421054
+ICML,2009,Object Recognition and Feature Matching,2,190,0.010526315789473684
+ICML,2009,Online Learning and Bandits,8,190,0.042105263157894736
+ICML,2009,Reinforcement Learning Foundations,21,190,0.11052631578947368
+ICML,2009,Semi-Supervised Learning & Domain Adaptation,7,190,0.03684210526315789
+ICML,2009,Speech and Audio Language Models,2,190,0.010526315789473684
+ICML,2009,Stochastic and Convex Optimization,13,190,0.06842105263157895
+ICML,2009,Visual Recognition and Object Detection,4,190,0.021052631578947368
+ICML,2012,3D Scene Reconstruction and Geometry,2,271,0.007380073800738007
+ICML,2012,Adversarial Robustness & ML Security,2,271,0.007380073800738007
+ICML,2012,Bayesian Inference for Dynamical Systems,18,271,0.06642066420664207
+ICML,2012,Causal Inference and Discovery,4,271,0.014760147601476014
+ICML,2012,Computational Neuroscience & Spiking Networks,3,271,0.01107011070110701
+ICML,2012,Conversational AI and Social Dynamics,3,271,0.01107011070110701
+ICML,2012,Deep Learning Theory and Generalization,1,271,0.0036900369003690036
+ICML,2012,Efficient Transfer and Model Reuse,1,271,0.0036900369003690036
+ICML,2012,Efficient Transformer LLM Training,1,271,0.0036900369003690036
+ICML,2012,"Fairness, Ranking, and Conformal Prediction",13,271,0.04797047970479705
+ICML,2012,Federated Learning and Differential Privacy,1,271,0.0036900369003690036
+ICML,2012,Graph Neural Networks and Generation,11,271,0.04059040590405904
+ICML,2012,Human Video Understanding & Motion,2,271,0.007380073800738007
+ICML,2012,Image Generation with Diffusion Models,2,271,0.007380073800738007
+ICML,2012,Information Extraction & Summarization,13,271,0.04797047970479705
+ICML,2012,Kernel and Spectral Methods,100,271,0.36900369003690037
+ICML,2012,LLM Reasoning and Agentic Tool Use,1,271,0.0036900369003690036
+ICML,2012,Machine Translation and Multilingual NLP,5,271,0.01845018450184502
+ICML,2012,Object Recognition and Feature Matching,3,271,0.01107011070110701
+ICML,2012,Online Learning and Bandits,15,271,0.055350553505535055
+ICML,2012,Reinforcement Learning Foundations,21,271,0.07749077490774908
+ICML,2012,Semi-Supervised Learning & Domain Adaptation,15,271,0.055350553505535055
+ICML,2012,Speech and Audio Language Models,4,271,0.014760147601476014
+ICML,2012,Stochastic and Convex Optimization,26,271,0.0959409594095941
+ICML,2012,Vision-Language Models & Captioning,1,271,0.0036900369003690036
+ICML,2012,Visual Recognition and Object Detection,3,271,0.01107011070110701
+ICML,2014,Adversarial Robustness & ML Security,1,290,0.0034482758620689655
+ICML,2014,Bayesian Inference for Dynamical Systems,33,290,0.11379310344827587
+ICML,2014,Causal Inference and Discovery,4,290,0.013793103448275862
+ICML,2014,Computational Neuroscience & Spiking Networks,1,290,0.0034482758620689655
+ICML,2014,Conversational AI and Social Dynamics,1,290,0.0034482758620689655
+ICML,2014,Deep Learning Theory and Generalization,2,290,0.006896551724137931
+ICML,2014,Efficient Transformer LLM Training,2,290,0.006896551724137931
+ICML,2014,"Fairness, Ranking, and Conformal Prediction",12,290,0.041379310344827586
+ICML,2014,Federated Learning and Differential Privacy,2,290,0.006896551724137931
+ICML,2014,Graph Neural Networks and Generation,14,290,0.04827586206896552
+ICML,2014,Human Video Understanding & Motion,2,290,0.006896551724137931
+ICML,2014,Information Extraction & Summarization,6,290,0.020689655172413793
+ICML,2014,Kernel and Spectral Methods,118,290,0.4068965517241379
+ICML,2014,LLM Reasoning and Agentic Tool Use,2,290,0.006896551724137931
+ICML,2014,Machine Translation and Multilingual NLP,7,290,0.02413793103448276
+ICML,2014,Object Recognition and Feature Matching,6,290,0.020689655172413793
+ICML,2014,Online Learning and Bandits,23,290,0.07931034482758621
+ICML,2014,Reinforcement Learning Foundations,19,290,0.06551724137931035
+ICML,2014,Semi-Supervised Learning & Domain Adaptation,9,290,0.03103448275862069
+ICML,2014,Stochastic and Convex Optimization,22,290,0.07586206896551724
+ICML,2014,Vision-Language Models & Captioning,1,290,0.0034482758620689655
+ICML,2014,Visual Recognition and Object Detection,3,290,0.010344827586206896
+ICML,2015,Adversarial Robustness & ML Security,2,331,0.006042296072507553
+ICML,2015,Bayesian Inference for Dynamical Systems,46,331,0.13897280966767372
+ICML,2015,Causal Inference and Discovery,5,331,0.015105740181268883
+ICML,2015,Computational Neuroscience & Spiking Networks,5,331,0.015105740181268883
+ICML,2015,Deep Learning Theory and Generalization,14,331,0.04229607250755287
+ICML,2015,Efficient Transfer and Model Reuse,5,331,0.015105740181268883
+ICML,2015,Efficient Transformer LLM Training,4,331,0.012084592145015106
+ICML,2015,"Fairness, Ranking, and Conformal Prediction",13,331,0.03927492447129909
+ICML,2015,Federated Learning and Differential Privacy,4,331,0.012084592145015106
+ICML,2015,Graph Neural Networks and Generation,6,331,0.01812688821752266
+ICML,2015,Human Video Understanding & Motion,2,331,0.006042296072507553
+ICML,2015,Image Generation with Diffusion Models,4,331,0.012084592145015106
+ICML,2015,Information Extraction & Summarization,4,331,0.012084592145015106
+ICML,2015,Kernel and Spectral Methods,111,331,0.33534743202416917
+ICML,2015,LLM Knowledge & Question Answering,2,331,0.006042296072507553
+ICML,2015,LLM Reasoning and Agentic Tool Use,2,331,0.006042296072507553
+ICML,2015,Machine Translation and Multilingual NLP,5,331,0.015105740181268883
+ICML,2015,Object Recognition and Feature Matching,2,331,0.006042296072507553
+ICML,2015,Online Learning and Bandits,21,331,0.0634441087613293
+ICML,2015,Reinforcement Learning Foundations,15,331,0.045317220543806644
+ICML,2015,Semi-Supervised Learning & Domain Adaptation,15,331,0.045317220543806644
+ICML,2015,Speech and Audio Language Models,2,331,0.006042296072507553
+ICML,2015,Stochastic and Convex Optimization,35,331,0.10574018126888217
+ICML,2015,Vision-Language Models & Captioning,2,331,0.006042296072507553
+ICML,2015,Visual Recognition and Object Detection,5,331,0.015105740181268883
+ICML,2016,3D Scene Reconstruction and Geometry,2,373,0.005361930294906166
+ICML,2016,Bayesian Inference for Dynamical Systems,46,373,0.12332439678284182
+ICML,2016,Causal Inference and Discovery,7,373,0.01876675603217158
+ICML,2016,Computational Neuroscience & Spiking Networks,3,373,0.00804289544235925
+ICML,2016,Conversational AI and Social Dynamics,2,373,0.005361930294906166
+ICML,2016,Deep Learning Theory and Generalization,15,373,0.040214477211796246
+ICML,2016,Efficient Transfer and Model Reuse,10,373,0.02680965147453083
+ICML,2016,Efficient Transformer LLM Training,14,373,0.03753351206434316
+ICML,2016,"Fairness, Ranking, and Conformal Prediction",10,373,0.02680965147453083
+ICML,2016,Federated Learning and Differential Privacy,8,373,0.021447721179624665
+ICML,2016,Graph Neural Networks and Generation,10,373,0.02680965147453083
+ICML,2016,Human Video Understanding & Motion,5,373,0.013404825737265416
+ICML,2016,Image Generation with Diffusion Models,6,373,0.0160857908847185
+ICML,2016,Information Extraction & Summarization,3,373,0.00804289544235925
+ICML,2016,Kernel and Spectral Methods,93,373,0.24932975871313673
+ICML,2016,LLM Knowledge & Question Answering,3,373,0.00804289544235925
+ICML,2016,LLM Reasoning and Agentic Tool Use,5,373,0.013404825737265416
+ICML,2016,Machine Translation and Multilingual NLP,2,373,0.005361930294906166
+ICML,2016,Object Recognition and Feature Matching,2,373,0.005361930294906166
+ICML,2016,Online Learning and Bandits,23,373,0.06166219839142091
+ICML,2016,Reinforcement Learning Foundations,23,373,0.06166219839142091
+ICML,2016,Semi-Supervised Learning & Domain Adaptation,24,373,0.064343163538874
+ICML,2016,Speech and Audio Language Models,3,373,0.00804289544235925
+ICML,2016,Stochastic and Convex Optimization,49,373,0.13136729222520108
+ICML,2016,Vision-Language Models & Captioning,1,373,0.002680965147453083
+ICML,2016,Visual Recognition and Object Detection,4,373,0.010723860589812333
+ICML,2017,3D Scene Reconstruction and Geometry,1,467,0.0021413276231263384
+ICML,2017,Adversarial Robustness & ML Security,6,467,0.01284796573875803
+ICML,2017,Bayesian Inference for Dynamical Systems,44,467,0.09421841541755889
+ICML,2017,Causal Inference and Discovery,8,467,0.017130620985010708
+ICML,2017,Computational Neuroscience & Spiking Networks,2,467,0.004282655246252677
+ICML,2017,Conversational AI and Social Dynamics,2,467,0.004282655246252677
+ICML,2017,Deep Learning Theory and Generalization,43,467,0.09207708779443255
+ICML,2017,Efficient Transfer and Model Reuse,25,467,0.05353319057815846
+ICML,2017,Efficient Transformer LLM Training,6,467,0.01284796573875803
+ICML,2017,Face Recognition and Modeling,1,467,0.0021413276231263384
+ICML,2017,"Fairness, Ranking, and Conformal Prediction",16,467,0.034261241970021415
+ICML,2017,Federated Learning and Differential Privacy,13,467,0.027837259100642397
+ICML,2017,Graph Neural Networks and Generation,12,467,0.02569593147751606
+ICML,2017,Human Video Understanding & Motion,3,467,0.006423982869379015
+ICML,2017,Image Generation with Diffusion Models,13,467,0.027837259100642397
+ICML,2017,Information Extraction & Summarization,2,467,0.004282655246252677
+ICML,2017,Kernel and Spectral Methods,93,467,0.19914346895074947
+ICML,2017,LLM Knowledge & Question Answering,7,467,0.014989293361884369
+ICML,2017,LLM Reasoning and Agentic Tool Use,6,467,0.01284796573875803
+ICML,2017,LLM Safety and Jailbreak Attacks,1,467,0.0021413276231263384
+ICML,2017,Machine Translation and Multilingual NLP,6,467,0.01284796573875803
+ICML,2017,Online Learning and Bandits,32,467,0.06852248394004283
+ICML,2017,Reinforcement Learning Foundations,43,467,0.09207708779443255
+ICML,2017,Semi-Supervised Learning & Domain Adaptation,13,467,0.027837259100642397
+ICML,2017,Speech and Audio Language Models,8,467,0.017130620985010708
+ICML,2017,Stochastic and Convex Optimization,53,467,0.11349036402569593
+ICML,2017,Vision-Language Models & Captioning,2,467,0.004282655246252677
+ICML,2017,Visual Recognition and Object Detection,6,467,0.01284796573875803
+ICML,2018,3D Scene Reconstruction and Geometry,5,754,0.006631299734748011
+ICML,2018,Adversarial Robustness & ML Security,16,754,0.021220159151193633
+ICML,2018,Bayesian Inference for Dynamical Systems,89,754,0.11803713527851459
+ICML,2018,Causal Inference and Discovery,11,754,0.014588859416445624
+ICML,2018,Computational Neuroscience & Spiking Networks,4,754,0.005305039787798408
+ICML,2018,Conversational AI and Social Dynamics,1,754,0.001326259946949602
+ICML,2018,Deep Learning Theory and Generalization,56,754,0.07427055702917772
+ICML,2018,Efficient Transfer and Model Reuse,38,754,0.050397877984084884
+ICML,2018,Efficient Transformer LLM Training,10,754,0.013262599469496022
+ICML,2018,Face Recognition and Modeling,1,754,0.001326259946949602
+ICML,2018,"Fairness, Ranking, and Conformal Prediction",31,754,0.04111405835543767
+ICML,2018,Federated Learning and Differential Privacy,18,754,0.023872679045092837
+ICML,2018,Graph Neural Networks and Generation,24,754,0.03183023872679045
+ICML,2018,Human Video Understanding & Motion,7,754,0.009283819628647215
+ICML,2018,Image Generation with Diffusion Models,29,754,0.038461538461538464
+ICML,2018,Image and Video Super-Resolution & Restoration,3,754,0.003978779840848806
+ICML,2018,Information Extraction & Summarization,7,754,0.009283819628647215
+ICML,2018,Kernel and Spectral Methods,113,754,0.14986737400530503
+ICML,2018,LLM Knowledge & Question Answering,1,754,0.001326259946949602
+ICML,2018,LLM Reasoning and Agentic Tool Use,8,754,0.010610079575596816
+ICML,2018,Machine Translation and Multilingual NLP,8,754,0.010610079575596816
+ICML,2018,Object Recognition and Feature Matching,2,754,0.002652519893899204
+ICML,2018,Online Learning and Bandits,35,754,0.046419098143236075
+ICML,2018,Reinforcement Learning Foundations,96,754,0.1273209549071618
+ICML,2018,Semi-Supervised Learning & Domain Adaptation,20,754,0.026525198938992044
+ICML,2018,Speech and Audio Language Models,8,754,0.010610079575596816
+ICML,2018,Stochastic and Convex Optimization,104,754,0.13793103448275862
+ICML,2018,Vision-Language Models & Captioning,4,754,0.005305039787798408
+ICML,2018,Visual Recognition and Object Detection,5,754,0.006631299734748011
+ICML,2019,3D Scene Reconstruction and Geometry,5,879,0.005688282138794084
+ICML,2019,Adversarial Robustness & ML Security,33,879,0.03754266211604096
+ICML,2019,Bayesian Inference for Dynamical Systems,100,879,0.11376564277588168
+ICML,2019,Causal Inference and Discovery,15,879,0.017064846416382253
+ICML,2019,Computational Neuroscience & Spiking Networks,3,879,0.0034129692832764505
+ICML,2019,Conversational AI and Social Dynamics,3,879,0.0034129692832764505
+ICML,2019,Deep Learning Theory and Generalization,50,879,0.05688282138794084
+ICML,2019,Efficient Transfer and Model Reuse,53,879,0.06029579067121729
+ICML,2019,Efficient Transformer LLM Training,14,879,0.015927189988623434
+ICML,2019,Face Recognition and Modeling,1,879,0.0011376564277588168
+ICML,2019,"Fairness, Ranking, and Conformal Prediction",37,879,0.04209328782707622
+ICML,2019,Federated Learning and Differential Privacy,24,879,0.027303754266211604
+ICML,2019,Graph Neural Networks and Generation,39,879,0.04436860068259386
+ICML,2019,Human Video Understanding & Motion,1,879,0.0011376564277588168
+ICML,2019,Image Generation with Diffusion Models,26,879,0.02957906712172924
+ICML,2019,Image and Video Super-Resolution & Restoration,4,879,0.004550625711035267
+ICML,2019,Information Extraction & Summarization,3,879,0.0034129692832764505
+ICML,2019,Kernel and Spectral Methods,100,879,0.11376564277588168
+ICML,2019,LLM Knowledge & Question Answering,12,879,0.013651877133105802
+ICML,2019,LLM Reasoning and Agentic Tool Use,13,879,0.01478953356086462
+ICML,2019,Machine Translation and Multilingual NLP,10,879,0.011376564277588168
+ICML,2019,Object Recognition and Feature Matching,2,879,0.0022753128555176336
+ICML,2019,Online Learning and Bandits,55,879,0.06257110352673492
+ICML,2019,Reinforcement Learning Foundations,100,879,0.11376564277588168
+ICML,2019,Semi-Supervised Learning & Domain Adaptation,32,879,0.03640500568828214
+ICML,2019,Speech and Audio Language Models,16,879,0.01820250284414107
+ICML,2019,Stochastic and Convex Optimization,109,879,0.12400455062571103
+ICML,2019,Vision-Language Models & Captioning,2,879,0.0022753128555176336
+ICML,2019,Visual Recognition and Object Detection,17,879,0.019340159271899887
+ICML,2020,3D Scene Reconstruction and Geometry,8,1219,0.006562756357670222
+ICML,2020,Adversarial Robustness & ML Security,54,1219,0.044298605414273995
+ICML,2020,Bayesian Inference for Dynamical Systems,121,1219,0.0992616899097621
+ICML,2020,Causal Inference and Discovery,24,1219,0.019688269073010665
+ICML,2020,Computational Neuroscience & Spiking Networks,2,1219,0.0016406890894175555
+ICML,2020,Conversational AI and Social Dynamics,3,1219,0.002461033634126333
+ICML,2020,Deep Learning Theory and Generalization,84,1219,0.06890894175553733
+ICML,2020,Efficient Transfer and Model Reuse,81,1219,0.06644790812141099
+ICML,2020,Efficient Transformer LLM Training,16,1219,0.013125512715340444
+ICML,2020,Face Recognition and Modeling,2,1219,0.0016406890894175555
+ICML,2020,"Fairness, Ranking, and Conformal Prediction",58,1219,0.0475799835931091
+ICML,2020,Federated Learning and Differential Privacy,28,1219,0.022969647251845776
+ICML,2020,Graph Neural Networks and Generation,55,1219,0.045118949958982774
+ICML,2020,Human Video Understanding & Motion,9,1219,0.007383100902378999
+ICML,2020,Image Generation with Diffusion Models,28,1219,0.022969647251845776
+ICML,2020,Image and Video Super-Resolution & Restoration,5,1219,0.004101722723543888
+ICML,2020,Information Extraction & Summarization,7,1219,0.005742411812961444
+ICML,2020,Kernel and Spectral Methods,101,1219,0.08285479901558655
+ICML,2020,LLM Knowledge & Question Answering,12,1219,0.009844134536505332
+ICML,2020,LLM Reasoning and Agentic Tool Use,12,1219,0.009844134536505332
+ICML,2020,LLM Safety and Jailbreak Attacks,2,1219,0.0016406890894175555
+ICML,2020,Machine Translation and Multilingual NLP,11,1219,0.009023789991796555
+ICML,2020,Object Recognition and Feature Matching,3,1219,0.002461033634126333
+ICML,2020,Online Learning and Bandits,104,1219,0.08531583264971287
+ICML,2020,Reinforcement Learning Foundations,176,1219,0.1443806398687449
+ICML,2020,Semi-Supervised Learning & Domain Adaptation,67,1219,0.054963084495488104
+ICML,2020,Speech and Audio Language Models,5,1219,0.004101722723543888
+ICML,2020,Stochastic and Convex Optimization,123,1219,0.10090237899917966
+ICML,2020,Vision-Language Models & Captioning,2,1219,0.0016406890894175555
+ICML,2020,Visual Recognition and Object Detection,16,1219,0.013125512715340444
+ICML,2021,3D Scene Reconstruction and Geometry,7,1153,0.006071118820468344
+ICML,2021,Adversarial Robustness & ML Security,43,1153,0.0372940156114484
+ICML,2021,Bayesian Inference for Dynamical Systems,100,1153,0.08673026886383348
+ICML,2021,Causal Inference and Discovery,22,1153,0.019080659150043366
+ICML,2021,Computational Neuroscience & Spiking Networks,9,1153,0.007805724197745013
+ICML,2021,Conversational AI and Social Dynamics,5,1153,0.004336513443191674
+ICML,2021,Deep Learning Theory and Generalization,78,1153,0.06764960971379011
+ICML,2021,Efficient Transfer and Model Reuse,68,1153,0.05897658282740677
+ICML,2021,Efficient Transformer LLM Training,31,1153,0.026886383347788378
+ICML,2021,Face Recognition and Modeling,1,1153,0.0008673026886383347
+ICML,2021,"Fairness, Ranking, and Conformal Prediction",27,1153,0.023417172593235037
+ICML,2021,Federated Learning and Differential Privacy,61,1153,0.05290546400693842
+ICML,2021,Graph Neural Networks and Generation,61,1153,0.05290546400693842
+ICML,2021,Human Video Understanding & Motion,5,1153,0.004336513443191674
+ICML,2021,Image Generation with Diffusion Models,31,1153,0.026886383347788378
+ICML,2021,Image and Video Super-Resolution & Restoration,3,1153,0.0026019080659150044
+ICML,2021,Information Extraction & Summarization,4,1153,0.003469210754553339
+ICML,2021,Kernel and Spectral Methods,94,1153,0.08152645273200347
+ICML,2021,LLM Knowledge & Question Answering,12,1153,0.010407632263660017
+ICML,2021,LLM Reasoning and Agentic Tool Use,17,1153,0.014744145706851692
+ICML,2021,Machine Translation and Multilingual NLP,7,1153,0.006071118820468344
+ICML,2021,Object Recognition and Feature Matching,5,1153,0.004336513443191674
+ICML,2021,Online Learning and Bandits,93,1153,0.08065915004336513
+ICML,2021,Reinforcement Learning Foundations,164,1153,0.1422376409366869
+ICML,2021,Semi-Supervised Learning & Domain Adaptation,77,1153,0.06678230702515178
+ICML,2021,Speech and Audio Language Models,12,1153,0.010407632263660017
+ICML,2021,Stochastic and Convex Optimization,94,1153,0.08152645273200347
+ICML,2021,Vision-Language Models & Captioning,7,1153,0.006071118820468344
+ICML,2021,Visual Recognition and Object Detection,15,1153,0.013009540329575022
+ICML,2022,3D Scene Reconstruction and Geometry,8,1347,0.005939123979213066
+ICML,2022,Adversarial Robustness & ML Security,59,1347,0.04380103934669636
+ICML,2022,Bayesian Inference for Dynamical Systems,105,1347,0.0779510022271715
+ICML,2022,Causal Inference and Discovery,32,1347,0.023756495916852263
+ICML,2022,Computational Neuroscience & Spiking Networks,15,1347,0.011135857461024499
+ICML,2022,Conversational AI and Social Dynamics,8,1347,0.005939123979213066
+ICML,2022,Deep Learning Theory and Generalization,91,1347,0.06755753526354863
+ICML,2022,Efficient Transfer and Model Reuse,77,1347,0.05716406829992576
+ICML,2022,Efficient Transformer LLM Training,30,1347,0.022271714922048998
+ICML,2022,Face Recognition and Modeling,1,1347,0.0007423904974016332
+ICML,2022,"Fairness, Ranking, and Conformal Prediction",58,1347,0.04305864884929473
+ICML,2022,Federated Learning and Differential Privacy,69,1347,0.051224944320712694
+ICML,2022,Graph Neural Networks and Generation,75,1347,0.0556792873051225
+ICML,2022,Human Video Understanding & Motion,10,1347,0.007423904974016332
+ICML,2022,Image Generation with Diffusion Models,34,1347,0.025241276911655532
+ICML,2022,Image and Video Super-Resolution & Restoration,9,1347,0.0066815144766146995
+ICML,2022,Information Extraction & Summarization,2,1347,0.0014847809948032665
+ICML,2022,Kernel and Spectral Methods,100,1347,0.07423904974016332
+ICML,2022,LLM Knowledge & Question Answering,22,1347,0.016332590942835932
+ICML,2022,LLM Reasoning and Agentic Tool Use,21,1347,0.015590200445434299
+ICML,2022,LLM Safety and Jailbreak Attacks,2,1347,0.0014847809948032665
+ICML,2022,Machine Translation and Multilingual NLP,5,1347,0.003711952487008166
+ICML,2022,Object Recognition and Feature Matching,2,1347,0.0014847809948032665
+ICML,2022,Online Learning and Bandits,96,1347,0.07126948775055679
+ICML,2022,Reinforcement Learning Foundations,177,1347,0.13140311804008908
+ICML,2022,Semi-Supervised Learning & Domain Adaptation,77,1347,0.05716406829992576
+ICML,2022,Speech and Audio Language Models,13,1347,0.009651076466221232
+ICML,2022,Stochastic and Convex Optimization,112,1347,0.08314773570898293
+ICML,2022,Vision-Language Models & Captioning,15,1347,0.011135857461024499
+ICML,2022,Visual Recognition and Object Detection,22,1347,0.016332590942835932
+ICML,2023,3D Scene Reconstruction and Geometry,17,1913,0.008886565603763722
+ICML,2023,Adversarial Robustness & ML Security,69,1913,0.03606900156821746
+ICML,2023,Bayesian Inference for Dynamical Systems,168,1913,0.08782017773131208
+ICML,2023,Causal Inference and Discovery,56,1913,0.029273392577104027
+ICML,2023,Computational Neuroscience & Spiking Networks,23,1913,0.012023000522739153
+ICML,2023,Conversational AI and Social Dynamics,6,1913,0.0031364349189754314
+ICML,2023,Deep Learning Theory and Generalization,139,1913,0.07266074228959749
+ICML,2023,Efficient Transfer and Model Reuse,91,1913,0.04756926293779404
+ICML,2023,Efficient Transformer LLM Training,68,1913,0.03554626241505489
+ICML,2023,Face Recognition and Modeling,2,1913,0.0010454783063251437
+ICML,2023,"Fairness, Ranking, and Conformal Prediction",59,1913,0.030841610036591742
+ICML,2023,Federated Learning and Differential Privacy,83,1913,0.043387349712493466
+ICML,2023,Graph Neural Networks and Generation,144,1913,0.07527443805541036
+ICML,2023,Human Video Understanding & Motion,10,1913,0.005227391531625719
+ICML,2023,Image Generation with Diffusion Models,64,1913,0.0334553058024046
+ICML,2023,Image and Video Super-Resolution & Restoration,18,1913,0.009409304756926294
+ICML,2023,Information Extraction & Summarization,3,1913,0.0015682174594877157
+ICML,2023,Kernel and Spectral Methods,98,1913,0.05122843700993204
+ICML,2023,LLM Knowledge & Question Answering,34,1913,0.017773131207527444
+ICML,2023,LLM Reasoning and Agentic Tool Use,61,1913,0.03188708834291688
+ICML,2023,LLM Safety and Jailbreak Attacks,8,1913,0.004181913225300575
+ICML,2023,Machine Translation and Multilingual NLP,8,1913,0.004181913225300575
+ICML,2023,Object Recognition and Feature Matching,2,1913,0.0010454783063251437
+ICML,2023,Online Learning and Bandits,132,1913,0.0690015682174595
+ICML,2023,Reinforcement Learning Foundations,235,1913,0.1228437009932044
+ICML,2023,Semi-Supervised Learning & Domain Adaptation,93,1913,0.048614741244119186
+ICML,2023,Speech and Audio Language Models,18,1913,0.009409304756926294
+ICML,2023,Stochastic and Convex Optimization,126,1913,0.06586513329848406
+ICML,2023,Vision-Language Models & Captioning,37,1913,0.01934134866701516
+ICML,2023,Visual Recognition and Object Detection,41,1913,0.021432305279665446
+ICML,2024,3D Scene Reconstruction and Geometry,37,2696,0.013724035608308606
+ICML,2024,Adversarial Robustness & ML Security,82,2696,0.030415430267062313
+ICML,2024,Bayesian Inference for Dynamical Systems,197,2696,0.07307121661721068
+ICML,2024,Causal Inference and Discovery,69,2696,0.02559347181008902
+ICML,2024,Computational Neuroscience & Spiking Networks,47,2696,0.017433234421364987
+ICML,2024,Conversational AI and Social Dynamics,23,2696,0.008531157270029673
+ICML,2024,Deep Learning Theory and Generalization,129,2696,0.0478486646884273
+ICML,2024,Efficient Transfer and Model Reuse,139,2696,0.051557863501483676
+ICML,2024,Efficient Transformer LLM Training,199,2696,0.07381305637982195
+ICML,2024,Face Recognition and Modeling,5,2696,0.00185459940652819
+ICML,2024,"Fairness, Ranking, and Conformal Prediction",74,2696,0.02744807121661721
+ICML,2024,Federated Learning and Differential Privacy,114,2696,0.04228486646884273
+ICML,2024,Graph Neural Networks and Generation,187,2696,0.0693620178041543
+ICML,2024,Human Video Understanding & Motion,24,2696,0.008902077151335312
+ICML,2024,Image Generation with Diffusion Models,88,2696,0.032640949554896145
+ICML,2024,Image and Video Super-Resolution & Restoration,25,2696,0.009272997032640949
+ICML,2024,Information Extraction & Summarization,2,2696,0.000741839762611276
+ICML,2024,Kernel and Spectral Methods,113,2696,0.04191394658753709
+ICML,2024,LLM Knowledge & Question Answering,100,2696,0.037091988130563795
+ICML,2024,LLM Reasoning and Agentic Tool Use,174,2696,0.064540059347181
+ICML,2024,LLM Safety and Jailbreak Attacks,46,2696,0.017062314540059347
+ICML,2024,Machine Translation and Multilingual NLP,5,2696,0.00185459940652819
+ICML,2024,Object Recognition and Feature Matching,8,2696,0.002967359050445104
+ICML,2024,Online Learning and Bandits,98,2696,0.03635014836795252
+ICML,2024,Reinforcement Learning Foundations,290,2696,0.10756676557863501
+ICML,2024,Semi-Supervised Learning & Domain Adaptation,74,2696,0.02744807121661721
+ICML,2024,Speech and Audio Language Models,35,2696,0.01298219584569733
+ICML,2024,Stochastic and Convex Optimization,165,2696,0.061201780415430264
+ICML,2024,Vision-Language Models & Captioning,88,2696,0.032640949554896145
+ICML,2024,Visual Recognition and Object Detection,59,2696,0.02188427299703264
+ICML,2025,3D Scene Reconstruction and Geometry,45,2695,0.016697588126159554
+ICML,2025,Adversarial Robustness & ML Security,91,2695,0.033766233766233764
+ICML,2025,Bayesian Inference for Dynamical Systems,200,2695,0.07421150278293136
+ICML,2025,Causal Inference and Discovery,57,2695,0.021150278293135438
+ICML,2025,Computational Neuroscience & Spiking Networks,40,2695,0.014842300556586271
+ICML,2025,Conversational AI and Social Dynamics,37,2695,0.013729128014842301
+ICML,2025,Deep Learning Theory and Generalization,94,2695,0.034879406307977735
+ICML,2025,Efficient Transfer and Model Reuse,118,2695,0.0437847866419295
+ICML,2025,Efficient Transformer LLM Training,239,2695,0.08868274582560297
+ICML,2025,Face Recognition and Modeling,6,2695,0.0022263450834879408
+ICML,2025,"Fairness, Ranking, and Conformal Prediction",89,2695,0.033024118738404454
+ICML,2025,Federated Learning and Differential Privacy,86,2695,0.03191094619666048
+ICML,2025,Graph Neural Networks and Generation,184,2695,0.06827458256029685
+ICML,2025,Human Video Understanding & Motion,28,2695,0.01038961038961039
+ICML,2025,Image Generation with Diffusion Models,117,2695,0.04341372912801484
+ICML,2025,Image and Video Super-Resolution & Restoration,18,2695,0.006679035250463822
+ICML,2025,Information Extraction & Summarization,5,2695,0.0018552875695732839
+ICML,2025,Kernel and Spectral Methods,151,2695,0.05602968460111317
+ICML,2025,LLM Knowledge & Question Answering,94,2695,0.034879406307977735
+ICML,2025,LLM Reasoning and Agentic Tool Use,219,2695,0.08126159554730983
+ICML,2025,LLM Safety and Jailbreak Attacks,51,2695,0.018923933209647494
+ICML,2025,Machine Translation and Multilingual NLP,5,2695,0.0018552875695732839
+ICML,2025,Object Recognition and Feature Matching,10,2695,0.0037105751391465678
+ICML,2025,Online Learning and Bandits,98,2695,0.03636363636363636
+ICML,2025,Reinforcement Learning Foundations,220,2695,0.08163265306122448
+ICML,2025,Semi-Supervised Learning & Domain Adaptation,92,2695,0.034137291280148425
+ICML,2025,Speech and Audio Language Models,31,2695,0.01150278293135436
+ICML,2025,Stochastic and Convex Optimization,115,2695,0.04267161410018553
+ICML,2025,Vision-Language Models & Captioning,98,2695,0.03636363636363636
+ICML,2025,Visual Recognition and Object Detection,57,2695,0.021150278293135438
+ICML,2026,Adversarial Robustness & ML Security,1,17,0.058823529411764705
+ICML,2026,Bayesian Inference for Dynamical Systems,2,17,0.11764705882352941
+ICML,2026,Causal Inference and Discovery,1,17,0.058823529411764705
+ICML,2026,Efficient Transformer LLM Training,1,17,0.058823529411764705
+ICML,2026,Federated Learning and Differential Privacy,1,17,0.058823529411764705
+ICML,2026,Graph Neural Networks and Generation,3,17,0.17647058823529413
+ICML,2026,Image Generation with Diffusion Models,1,17,0.058823529411764705
+ICML,2026,Online Learning and Bandits,2,17,0.11764705882352941
+ICML,2026,Reinforcement Learning Foundations,3,17,0.17647058823529413
+ICML,2026,Semi-Supervised Learning & Domain Adaptation,2,17,0.11764705882352941
+NeurIPS,2001,3D Scene Reconstruction and Geometry,2,206,0.009708737864077669
+NeurIPS,2001,Bayesian Inference for Dynamical Systems,17,206,0.0825242718446602
+NeurIPS,2001,Causal Inference and Discovery,3,206,0.014563106796116505
+NeurIPS,2001,Computational Neuroscience & Spiking Networks,29,206,0.1407766990291262
+NeurIPS,2001,Deep Learning Theory and Generalization,1,206,0.0048543689320388345
+NeurIPS,2001,Efficient Transformer LLM Training,2,206,0.009708737864077669
+NeurIPS,2001,Face Recognition and Modeling,1,206,0.0048543689320388345
+NeurIPS,2001,"Fairness, Ranking, and Conformal Prediction",8,206,0.038834951456310676
+NeurIPS,2001,Graph Neural Networks and Generation,2,206,0.009708737864077669
+NeurIPS,2001,Human Video Understanding & Motion,2,206,0.009708737864077669
+NeurIPS,2001,Image and Video Super-Resolution & Restoration,1,206,0.0048543689320388345
+NeurIPS,2001,Information Extraction & Summarization,2,206,0.009708737864077669
+NeurIPS,2001,Kernel and Spectral Methods,76,206,0.36893203883495146
+NeurIPS,2001,LLM Knowledge & Question Answering,2,206,0.009708737864077669
+NeurIPS,2001,Machine Translation and Multilingual NLP,6,206,0.02912621359223301
+NeurIPS,2001,Object Recognition and Feature Matching,10,206,0.04854368932038835
+NeurIPS,2001,Online Learning and Bandits,5,206,0.024271844660194174
+NeurIPS,2001,Reinforcement Learning Foundations,19,206,0.09223300970873786
+NeurIPS,2001,Semi-Supervised Learning & Domain Adaptation,2,206,0.009708737864077669
+NeurIPS,2001,Speech and Audio Language Models,6,206,0.02912621359223301
+NeurIPS,2001,Stochastic and Convex Optimization,6,206,0.02912621359223301
+NeurIPS,2001,Visual Recognition and Object Detection,4,206,0.019417475728155338
+NeurIPS,2006,3D Scene Reconstruction and Geometry,2,226,0.008849557522123894
+NeurIPS,2006,Adversarial Robustness & ML Security,1,226,0.004424778761061947
+NeurIPS,2006,Bayesian Inference for Dynamical Systems,15,226,0.06637168141592921
+NeurIPS,2006,Causal Inference and Discovery,3,226,0.01327433628318584
+NeurIPS,2006,Computational Neuroscience & Spiking Networks,31,226,0.13716814159292035
+NeurIPS,2006,Conversational AI and Social Dynamics,1,226,0.004424778761061947
+NeurIPS,2006,Deep Learning Theory and Generalization,2,226,0.008849557522123894
+NeurIPS,2006,Face Recognition and Modeling,2,226,0.008849557522123894
+NeurIPS,2006,"Fairness, Ranking, and Conformal Prediction",2,226,0.008849557522123894
+NeurIPS,2006,Graph Neural Networks and Generation,12,226,0.05309734513274336
+NeurIPS,2006,Human Video Understanding & Motion,8,226,0.035398230088495575
+NeurIPS,2006,Image and Video Super-Resolution & Restoration,3,226,0.01327433628318584
+NeurIPS,2006,Information Extraction & Summarization,5,226,0.022123893805309734
+NeurIPS,2006,Kernel and Spectral Methods,67,226,0.29646017699115046
+NeurIPS,2006,LLM Reasoning and Agentic Tool Use,1,226,0.004424778761061947
+NeurIPS,2006,Machine Translation and Multilingual NLP,6,226,0.02654867256637168
+NeurIPS,2006,Object Recognition and Feature Matching,21,226,0.09292035398230089
+NeurIPS,2006,Online Learning and Bandits,10,226,0.04424778761061947
+NeurIPS,2006,Reinforcement Learning Foundations,15,226,0.06637168141592921
+NeurIPS,2006,Semi-Supervised Learning & Domain Adaptation,7,226,0.030973451327433628
+NeurIPS,2006,Speech and Audio Language Models,3,226,0.01327433628318584
+NeurIPS,2006,Stochastic and Convex Optimization,7,226,0.030973451327433628
+NeurIPS,2006,Visual Recognition and Object Detection,2,226,0.008849557522123894
+NeurIPS,2014,3D Scene Reconstruction and Geometry,5,433,0.011547344110854504
+NeurIPS,2014,Adversarial Robustness & ML Security,1,433,0.0023094688221709007
+NeurIPS,2014,Bayesian Inference for Dynamical Systems,38,433,0.08775981524249422
+NeurIPS,2014,Causal Inference and Discovery,2,433,0.004618937644341801
+NeurIPS,2014,Computational Neuroscience & Spiking Networks,29,433,0.06697459584295612
+NeurIPS,2014,Deep Learning Theory and Generalization,6,433,0.013856812933025405
+NeurIPS,2014,Efficient Transfer and Model Reuse,7,433,0.016166281755196306
+NeurIPS,2014,Efficient Transformer LLM Training,4,433,0.009237875288683603
+NeurIPS,2014,Face Recognition and Modeling,2,433,0.004618937644341801
+NeurIPS,2014,"Fairness, Ranking, and Conformal Prediction",22,433,0.050808314087759814
+NeurIPS,2014,Federated Learning and Differential Privacy,3,433,0.006928406466512702
+NeurIPS,2014,Graph Neural Networks and Generation,7,433,0.016166281755196306
+NeurIPS,2014,Human Video Understanding & Motion,6,433,0.013856812933025405
+NeurIPS,2014,Image Generation with Diffusion Models,1,433,0.0023094688221709007
+NeurIPS,2014,Image and Video Super-Resolution & Restoration,4,433,0.009237875288683603
+NeurIPS,2014,Information Extraction & Summarization,12,433,0.02771362586605081
+NeurIPS,2014,Kernel and Spectral Methods,158,433,0.3648960739030023
+NeurIPS,2014,LLM Knowledge & Question Answering,2,433,0.004618937644341801
+NeurIPS,2014,LLM Reasoning and Agentic Tool Use,3,433,0.006928406466512702
+NeurIPS,2014,Machine Translation and Multilingual NLP,9,433,0.020785219399538105
+NeurIPS,2014,Object Recognition and Feature Matching,9,433,0.020785219399538105
+NeurIPS,2014,Online Learning and Bandits,26,433,0.06004618937644342
+NeurIPS,2014,Reinforcement Learning Foundations,16,433,0.03695150115473441
+NeurIPS,2014,Semi-Supervised Learning & Domain Adaptation,7,433,0.016166281755196306
+NeurIPS,2014,Speech and Audio Language Models,2,433,0.004618937644341801
+NeurIPS,2014,Stochastic and Convex Optimization,39,433,0.09006928406466513
+NeurIPS,2014,Vision-Language Models & Captioning,5,433,0.011547344110854504
+NeurIPS,2014,Visual Recognition and Object Detection,8,433,0.018475750577367205
+NeurIPS,2015,3D Scene Reconstruction and Geometry,2,441,0.0045351473922902496
+NeurIPS,2015,Adversarial Robustness & ML Security,2,441,0.0045351473922902496
+NeurIPS,2015,Bayesian Inference for Dynamical Systems,64,441,0.14512471655328799
+NeurIPS,2015,Causal Inference and Discovery,8,441,0.018140589569160998
+NeurIPS,2015,Computational Neuroscience & Spiking Networks,19,441,0.04308390022675737
+NeurIPS,2015,Conversational AI and Social Dynamics,4,441,0.009070294784580499
+NeurIPS,2015,Deep Learning Theory and Generalization,5,441,0.011337868480725623
+NeurIPS,2015,Efficient Transfer and Model Reuse,11,441,0.024943310657596373
+NeurIPS,2015,Efficient Transformer LLM Training,6,441,0.013605442176870748
+NeurIPS,2015,"Fairness, Ranking, and Conformal Prediction",14,441,0.031746031746031744
+NeurIPS,2015,Federated Learning and Differential Privacy,6,441,0.013605442176870748
+NeurIPS,2015,Graph Neural Networks and Generation,18,441,0.04081632653061224
+NeurIPS,2015,Human Video Understanding & Motion,4,441,0.009070294784580499
+NeurIPS,2015,Image Generation with Diffusion Models,2,441,0.0045351473922902496
+NeurIPS,2015,Image and Video Super-Resolution & Restoration,3,441,0.006802721088435374
+NeurIPS,2015,Information Extraction & Summarization,9,441,0.02040816326530612
+NeurIPS,2015,Kernel and Spectral Methods,113,441,0.2562358276643991
+NeurIPS,2015,LLM Knowledge & Question Answering,1,441,0.0022675736961451248
+NeurIPS,2015,LLM Reasoning and Agentic Tool Use,4,441,0.009070294784580499
+NeurIPS,2015,Machine Translation and Multilingual NLP,3,441,0.006802721088435374
+NeurIPS,2015,Object Recognition and Feature Matching,6,441,0.013605442176870748
+NeurIPS,2015,Online Learning and Bandits,41,441,0.09297052154195011
+NeurIPS,2015,Reinforcement Learning Foundations,14,441,0.031746031746031744
+NeurIPS,2015,Semi-Supervised Learning & Domain Adaptation,11,441,0.024943310657596373
+NeurIPS,2015,Speech and Audio Language Models,2,441,0.0045351473922902496
+NeurIPS,2015,Stochastic and Convex Optimization,52,441,0.11791383219954649
+NeurIPS,2015,Vision-Language Models & Captioning,8,441,0.018140589569160998
+NeurIPS,2015,Visual Recognition and Object Detection,9,441,0.02040816326530612
+NeurIPS,2016,3D Scene Reconstruction and Geometry,11,616,0.017857142857142856
+NeurIPS,2016,Adversarial Robustness & ML Security,9,616,0.01461038961038961
+NeurIPS,2016,Bayesian Inference for Dynamical Systems,67,616,0.10876623376623376
+NeurIPS,2016,Causal Inference and Discovery,8,616,0.012987012987012988
+NeurIPS,2016,Computational Neuroscience & Spiking Networks,18,616,0.02922077922077922
+NeurIPS,2016,Conversational AI and Social Dynamics,5,616,0.008116883116883116
+NeurIPS,2016,Deep Learning Theory and Generalization,20,616,0.032467532467532464
+NeurIPS,2016,Efficient Transfer and Model Reuse,17,616,0.027597402597402596
+NeurIPS,2016,Efficient Transformer LLM Training,7,616,0.011363636363636364
+NeurIPS,2016,Face Recognition and Modeling,1,616,0.0016233766233766235
+NeurIPS,2016,"Fairness, Ranking, and Conformal Prediction",22,616,0.03571428571428571
+NeurIPS,2016,Federated Learning and Differential Privacy,5,616,0.008116883116883116
+NeurIPS,2016,Graph Neural Networks and Generation,17,616,0.027597402597402596
+NeurIPS,2016,Human Video Understanding & Motion,12,616,0.01948051948051948
+NeurIPS,2016,Image Generation with Diffusion Models,13,616,0.021103896103896104
+NeurIPS,2016,Image and Video Super-Resolution & Restoration,7,616,0.011363636363636364
+NeurIPS,2016,Information Extraction & Summarization,4,616,0.006493506493506494
+NeurIPS,2016,Kernel and Spectral Methods,147,616,0.23863636363636365
+NeurIPS,2016,LLM Knowledge & Question Answering,1,616,0.0016233766233766235
+NeurIPS,2016,LLM Reasoning and Agentic Tool Use,10,616,0.016233766233766232
+NeurIPS,2016,Machine Translation and Multilingual NLP,5,616,0.008116883116883116
+NeurIPS,2016,Object Recognition and Feature Matching,5,616,0.008116883116883116
+NeurIPS,2016,Online Learning and Bandits,48,616,0.07792207792207792
+NeurIPS,2016,Reinforcement Learning Foundations,33,616,0.05357142857142857
+NeurIPS,2016,Semi-Supervised Learning & Domain Adaptation,20,616,0.032467532467532464
+NeurIPS,2016,Speech and Audio Language Models,6,616,0.00974025974025974
+NeurIPS,2016,Stochastic and Convex Optimization,74,616,0.12012987012987013
+NeurIPS,2016,Vision-Language Models & Captioning,11,616,0.017857142857142856
+NeurIPS,2016,Visual Recognition and Object Detection,13,616,0.021103896103896104
+NeurIPS,2017,3D Scene Reconstruction and Geometry,10,791,0.012642225031605562
+NeurIPS,2017,Adversarial Robustness & ML Security,15,791,0.018963337547408345
+NeurIPS,2017,Bayesian Inference for Dynamical Systems,81,791,0.10240202275600506
+NeurIPS,2017,Causal Inference and Discovery,17,791,0.021491782553729456
+NeurIPS,2017,Computational Neuroscience & Spiking Networks,28,791,0.035398230088495575
+NeurIPS,2017,Conversational AI and Social Dynamics,4,791,0.0050568900126422255
+NeurIPS,2017,Deep Learning Theory and Generalization,46,791,0.05815423514538559
+NeurIPS,2017,Efficient Transfer and Model Reuse,29,791,0.03666245259165613
+NeurIPS,2017,Efficient Transformer LLM Training,9,791,0.011378002528445006
+NeurIPS,2017,Face Recognition and Modeling,7,791,0.008849557522123894
+NeurIPS,2017,"Fairness, Ranking, and Conformal Prediction",35,791,0.04424778761061947
+NeurIPS,2017,Federated Learning and Differential Privacy,10,791,0.012642225031605562
+NeurIPS,2017,Graph Neural Networks and Generation,22,791,0.02781289506953224
+NeurIPS,2017,Human Video Understanding & Motion,11,791,0.01390644753476612
+NeurIPS,2017,Image Generation with Diffusion Models,37,791,0.04677623261694058
+NeurIPS,2017,Image and Video Super-Resolution & Restoration,5,791,0.006321112515802781
+NeurIPS,2017,Information Extraction & Summarization,4,791,0.0050568900126422255
+NeurIPS,2017,Kernel and Spectral Methods,138,791,0.17446270543615677
+NeurIPS,2017,LLM Knowledge & Question Answering,5,791,0.006321112515802781
+NeurIPS,2017,LLM Reasoning and Agentic Tool Use,6,791,0.007585335018963337
+NeurIPS,2017,Machine Translation and Multilingual NLP,5,791,0.006321112515802781
+NeurIPS,2017,Object Recognition and Feature Matching,7,791,0.008849557522123894
+NeurIPS,2017,Online Learning and Bandits,56,791,0.07079646017699115
+NeurIPS,2017,Reinforcement Learning Foundations,56,791,0.07079646017699115
+NeurIPS,2017,Semi-Supervised Learning & Domain Adaptation,21,791,0.02654867256637168
+NeurIPS,2017,Speech and Audio Language Models,11,791,0.01390644753476612
+NeurIPS,2017,Stochastic and Convex Optimization,94,791,0.11883691529709228
+NeurIPS,2017,Vision-Language Models & Captioning,10,791,0.012642225031605562
+NeurIPS,2017,Visual Recognition and Object Detection,12,791,0.015170670037926675
+NeurIPS,2018,3D Scene Reconstruction and Geometry,21,1090,0.01926605504587156
+NeurIPS,2018,Adversarial Robustness & ML Security,34,1090,0.031192660550458717
+NeurIPS,2018,Bayesian Inference for Dynamical Systems,108,1090,0.09908256880733946
+NeurIPS,2018,Causal Inference and Discovery,18,1090,0.01651376146788991
+NeurIPS,2018,Computational Neuroscience & Spiking Networks,28,1090,0.025688073394495414
+NeurIPS,2018,Conversational AI and Social Dynamics,8,1090,0.007339449541284404
+NeurIPS,2018,Deep Learning Theory and Generalization,78,1090,0.07155963302752294
+NeurIPS,2018,Efficient Transfer and Model Reuse,64,1090,0.05871559633027523
+NeurIPS,2018,Efficient Transformer LLM Training,15,1090,0.013761467889908258
+NeurIPS,2018,Face Recognition and Modeling,4,1090,0.003669724770642202
+NeurIPS,2018,"Fairness, Ranking, and Conformal Prediction",38,1090,0.03486238532110092
+NeurIPS,2018,Federated Learning and Differential Privacy,21,1090,0.01926605504587156
+NeurIPS,2018,Graph Neural Networks and Generation,39,1090,0.03577981651376147
+NeurIPS,2018,Human Video Understanding & Motion,17,1090,0.015596330275229359
+NeurIPS,2018,Image Generation with Diffusion Models,42,1090,0.03853211009174312
+NeurIPS,2018,Image and Video Super-Resolution & Restoration,11,1090,0.010091743119266056
+NeurIPS,2018,Information Extraction & Summarization,10,1090,0.009174311926605505
+NeurIPS,2018,Kernel and Spectral Methods,122,1090,0.11192660550458716
+NeurIPS,2018,LLM Knowledge & Question Answering,12,1090,0.011009174311926606
+NeurIPS,2018,LLM Reasoning and Agentic Tool Use,17,1090,0.015596330275229359
+NeurIPS,2018,LLM Safety and Jailbreak Attacks,1,1090,0.0009174311926605505
+NeurIPS,2018,Machine Translation and Multilingual NLP,8,1090,0.007339449541284404
+NeurIPS,2018,Object Recognition and Feature Matching,10,1090,0.009174311926605505
+NeurIPS,2018,Online Learning and Bandits,69,1090,0.06330275229357799
+NeurIPS,2018,Reinforcement Learning Foundations,103,1090,0.0944954128440367
+NeurIPS,2018,Semi-Supervised Learning & Domain Adaptation,32,1090,0.029357798165137616
+NeurIPS,2018,Speech and Audio Language Models,9,1090,0.008256880733944955
+NeurIPS,2018,Stochastic and Convex Optimization,104,1090,0.09541284403669725
+NeurIPS,2018,Vision-Language Models & Captioning,21,1090,0.01926605504587156
+NeurIPS,2018,Visual Recognition and Object Detection,26,1090,0.023853211009174313
+NeurIPS,2019,3D Scene Reconstruction and Geometry,25,1477,0.016926201760324982
+NeurIPS,2019,Adversarial Robustness & ML Security,45,1477,0.03046716316858497
+NeurIPS,2019,Bayesian Inference for Dynamical Systems,149,1477,0.1008801624915369
+NeurIPS,2019,Causal Inference and Discovery,23,1477,0.015572105619498984
+NeurIPS,2019,Computational Neuroscience & Spiking Networks,34,1477,0.023019634394041977
+NeurIPS,2019,Conversational AI and Social Dynamics,7,1477,0.004739336492890996
+NeurIPS,2019,Deep Learning Theory and Generalization,115,1477,0.07786052809749493
+NeurIPS,2019,Efficient Transfer and Model Reuse,96,1477,0.06499661475964794
+NeurIPS,2019,Efficient Transformer LLM Training,23,1477,0.015572105619498984
+NeurIPS,2019,Face Recognition and Modeling,4,1477,0.002708192281651997
+NeurIPS,2019,"Fairness, Ranking, and Conformal Prediction",42,1477,0.02843601895734597
+NeurIPS,2019,Federated Learning and Differential Privacy,41,1477,0.027758970886932972
+NeurIPS,2019,Graph Neural Networks and Generation,60,1477,0.040622884224779957
+NeurIPS,2019,Human Video Understanding & Motion,23,1477,0.015572105619498984
+NeurIPS,2019,Image Generation with Diffusion Models,54,1477,0.03656059580230196
+NeurIPS,2019,Image and Video Super-Resolution & Restoration,13,1477,0.008801624915368992
+NeurIPS,2019,Information Extraction & Summarization,7,1477,0.004739336492890996
+NeurIPS,2019,Kernel and Spectral Methods,157,1477,0.10629654705484089
+NeurIPS,2019,LLM Knowledge & Question Answering,17,1477,0.011509817197020988
+NeurIPS,2019,LLM Reasoning and Agentic Tool Use,22,1477,0.014895057549085985
+NeurIPS,2019,LLM Safety and Jailbreak Attacks,1,1477,0.0006770480704129993
+NeurIPS,2019,Machine Translation and Multilingual NLP,11,1477,0.007447528774542992
+NeurIPS,2019,Object Recognition and Feature Matching,16,1477,0.010832769126607989
+NeurIPS,2019,Online Learning and Bandits,89,1477,0.06025727826675694
+NeurIPS,2019,Reinforcement Learning Foundations,163,1477,0.1103588354773189
+NeurIPS,2019,Semi-Supervised Learning & Domain Adaptation,36,1477,0.024373730534867976
+NeurIPS,2019,Speech and Audio Language Models,8,1477,0.005416384563303994
+NeurIPS,2019,Stochastic and Convex Optimization,140,1477,0.0947867298578199
+NeurIPS,2019,Vision-Language Models & Captioning,18,1477,0.012186865267433988
+NeurIPS,2019,Visual Recognition and Object Detection,38,1477,0.025727826675693975
+NeurIPS,2020,3D Scene Reconstruction and Geometry,53,1906,0.027806925498426022
+NeurIPS,2020,Adversarial Robustness & ML Security,65,1906,0.03410283315844701
+NeurIPS,2020,Bayesian Inference for Dynamical Systems,177,1906,0.09286463798530954
+NeurIPS,2020,Causal Inference and Discovery,44,1906,0.023084994753410283
+NeurIPS,2020,Computational Neuroscience & Spiking Networks,42,1906,0.022035676810073453
+NeurIPS,2020,Conversational AI and Social Dynamics,7,1906,0.0036726128016789086
+NeurIPS,2020,Deep Learning Theory and Generalization,144,1906,0.07555089192025184
+NeurIPS,2020,Efficient Transfer and Model Reuse,129,1906,0.0676810073452256
+NeurIPS,2020,Efficient Transformer LLM Training,32,1906,0.016789087093389297
+NeurIPS,2020,Face Recognition and Modeling,3,1906,0.0015739769150052466
+NeurIPS,2020,"Fairness, Ranking, and Conformal Prediction",56,1906,0.02938090241343127
+NeurIPS,2020,Federated Learning and Differential Privacy,46,1906,0.024134312696747113
+NeurIPS,2020,Graph Neural Networks and Generation,98,1906,0.05141657922350472
+NeurIPS,2020,Human Video Understanding & Motion,37,1906,0.019412381951731374
+NeurIPS,2020,Image Generation with Diffusion Models,50,1906,0.026232948583420776
+NeurIPS,2020,Image and Video Super-Resolution & Restoration,18,1906,0.00944386149003148
+NeurIPS,2020,Information Extraction & Summarization,7,1906,0.0036726128016789086
+NeurIPS,2020,Kernel and Spectral Methods,134,1906,0.07030430220356768
+NeurIPS,2020,LLM Knowledge & Question Answering,20,1906,0.01049317943336831
+NeurIPS,2020,LLM Reasoning and Agentic Tool Use,17,1906,0.008919202518363064
+NeurIPS,2020,Machine Translation and Multilingual NLP,10,1906,0.005246589716684155
+NeurIPS,2020,Object Recognition and Feature Matching,13,1906,0.006820566631689402
+NeurIPS,2020,Online Learning and Bandits,124,1906,0.06505771248688352
+NeurIPS,2020,Reinforcement Learning Foundations,239,1906,0.12539349422875132
+NeurIPS,2020,Semi-Supervised Learning & Domain Adaptation,88,1906,0.046169989506820566
+NeurIPS,2020,Speech and Audio Language Models,16,1906,0.008394543546694649
+NeurIPS,2020,Stochastic and Convex Optimization,159,1906,0.08342077649527807
+NeurIPS,2020,Vision-Language Models & Captioning,18,1906,0.00944386149003148
+NeurIPS,2020,Visual Recognition and Object Detection,60,1906,0.03147953830010493
+NeurIPS,2021,3D Scene Reconstruction and Geometry,57,2343,0.024327784891165175
+NeurIPS,2021,Adversarial Robustness & ML Security,75,2343,0.03201024327784891
+NeurIPS,2021,Bayesian Inference for Dynamical Systems,190,2343,0.08109261630388391
+NeurIPS,2021,Causal Inference and Discovery,54,2343,0.023047375160051217
+NeurIPS,2021,Computational Neuroscience & Spiking Networks,41,2343,0.017498932991890738
+NeurIPS,2021,Conversational AI and Social Dynamics,9,2343,0.0038412291933418692
+NeurIPS,2021,Deep Learning Theory and Generalization,148,2343,0.06316688006828852
+NeurIPS,2021,Efficient Transfer and Model Reuse,144,2343,0.06145966709346991
+NeurIPS,2021,Efficient Transformer LLM Training,45,2343,0.019206145966709345
+NeurIPS,2021,Face Recognition and Modeling,2,2343,0.0008536064874093043
+NeurIPS,2021,"Fairness, Ranking, and Conformal Prediction",72,2343,0.030729833546734954
+NeurIPS,2021,Federated Learning and Differential Privacy,80,2343,0.034144259496372176
+NeurIPS,2021,Graph Neural Networks and Generation,100,2343,0.04268032437046521
+NeurIPS,2021,Human Video Understanding & Motion,56,2343,0.02390098164746052
+NeurIPS,2021,Image Generation with Diffusion Models,58,2343,0.024754588134869825
+NeurIPS,2021,Image and Video Super-Resolution & Restoration,30,2343,0.012804097311139564
+NeurIPS,2021,Information Extraction & Summarization,7,2343,0.002987622705932565
+NeurIPS,2021,Kernel and Spectral Methods,157,2343,0.0670081092616304
+NeurIPS,2021,LLM Knowledge & Question Answering,30,2343,0.012804097311139564
+NeurIPS,2021,LLM Reasoning and Agentic Tool Use,43,2343,0.01835253947930004
+NeurIPS,2021,LLM Safety and Jailbreak Attacks,1,2343,0.0004268032437046522
+NeurIPS,2021,Machine Translation and Multilingual NLP,11,2343,0.004694835680751174
+NeurIPS,2021,Object Recognition and Feature Matching,16,2343,0.006828851899274435
+NeurIPS,2021,Online Learning and Bandits,176,2343,0.07511737089201878
+NeurIPS,2021,Reinforcement Learning Foundations,275,2343,0.11737089201877934
+NeurIPS,2021,Semi-Supervised Learning & Domain Adaptation,113,2343,0.04822876653862569
+NeurIPS,2021,Speech and Audio Language Models,18,2343,0.0076824583866837385
+NeurIPS,2021,Stochastic and Convex Optimization,196,2343,0.08365343576611182
+NeurIPS,2021,Vision-Language Models & Captioning,41,2343,0.017498932991890738
+NeurIPS,2021,Visual Recognition and Object Detection,98,2343,0.04182671788305591
+NeurIPS,2022,3D Scene Reconstruction and Geometry,108,2789,0.03872355683040516
+NeurIPS,2022,Adversarial Robustness & ML Security,104,2789,0.03728935102187164
+NeurIPS,2022,Bayesian Inference for Dynamical Systems,190,2789,0.06812477590534241
+NeurIPS,2022,Causal Inference and Discovery,54,2789,0.01936177841520258
+NeurIPS,2022,Computational Neuroscience & Spiking Networks,56,2789,0.020078881319469343
+NeurIPS,2022,Conversational AI and Social Dynamics,20,2789,0.007171029042667623
+NeurIPS,2022,Deep Learning Theory and Generalization,167,2789,0.05987809250627465
+NeurIPS,2022,Efficient Transfer and Model Reuse,200,2789,0.07171029042667623
+NeurIPS,2022,Efficient Transformer LLM Training,59,2789,0.021154535675869487
+NeurIPS,2022,Face Recognition and Modeling,13,2789,0.004661168877733955
+NeurIPS,2022,"Fairness, Ranking, and Conformal Prediction",88,2789,0.03155252778773754
+NeurIPS,2022,Federated Learning and Differential Privacy,94,2789,0.03370383650053783
+NeurIPS,2022,Graph Neural Networks and Generation,142,2789,0.05091430620294012
+NeurIPS,2022,Human Video Understanding & Motion,78,2789,0.027967013266403728
+NeurIPS,2022,Image Generation with Diffusion Models,67,2789,0.024022947292936535
+NeurIPS,2022,Image and Video Super-Resolution & Restoration,34,2789,0.012190749372534958
+NeurIPS,2022,Information Extraction & Summarization,12,2789,0.004302617425600574
+NeurIPS,2022,Kernel and Spectral Methods,124,2789,0.044460380064539264
+NeurIPS,2022,LLM Knowledge & Question Answering,53,2789,0.0190032269630692
+NeurIPS,2022,LLM Reasoning and Agentic Tool Use,63,2789,0.022588741484403013
+NeurIPS,2022,LLM Safety and Jailbreak Attacks,7,2789,0.002509860164933668
+NeurIPS,2022,Machine Translation and Multilingual NLP,12,2789,0.004302617425600574
+NeurIPS,2022,Object Recognition and Feature Matching,12,2789,0.004302617425600574
+NeurIPS,2022,Online Learning and Bandits,184,2789,0.06597346719254213
+NeurIPS,2022,Reinforcement Learning Foundations,320,2789,0.11473646468268196
+NeurIPS,2022,Semi-Supervised Learning & Domain Adaptation,135,2789,0.048404446038006456
+NeurIPS,2022,Speech and Audio Language Models,30,2789,0.010756543564001434
+NeurIPS,2022,Stochastic and Convex Optimization,190,2789,0.06812477590534241
+NeurIPS,2022,Vision-Language Models & Captioning,61,2789,0.02187163858013625
+NeurIPS,2022,Visual Recognition and Object Detection,112,2789,0.040157762638938686
+NeurIPS,2023,3D Scene Reconstruction and Geometry,165,3580,0.046089385474860335
+NeurIPS,2023,Adversarial Robustness & ML Security,112,3580,0.03128491620111732
+NeurIPS,2023,Bayesian Inference for Dynamical Systems,257,3580,0.0717877094972067
+NeurIPS,2023,Causal Inference and Discovery,74,3580,0.020670391061452513
+NeurIPS,2023,Computational Neuroscience & Spiking Networks,74,3580,0.020670391061452513
+NeurIPS,2023,Conversational AI and Social Dynamics,44,3580,0.012290502793296089
+NeurIPS,2023,Deep Learning Theory and Generalization,184,3580,0.05139664804469274
+NeurIPS,2023,Efficient Transfer and Model Reuse,192,3580,0.053631284916201116
+NeurIPS,2023,Efficient Transformer LLM Training,121,3580,0.033798882681564245
+NeurIPS,2023,Face Recognition and Modeling,17,3580,0.0047486033519553075
+NeurIPS,2023,"Fairness, Ranking, and Conformal Prediction",95,3580,0.02653631284916201
+NeurIPS,2023,Federated Learning and Differential Privacy,140,3580,0.03910614525139665
+NeurIPS,2023,Graph Neural Networks and Generation,212,3580,0.05921787709497207
+NeurIPS,2023,Human Video Understanding & Motion,96,3580,0.026815642458100558
+NeurIPS,2023,Image Generation with Diffusion Models,152,3580,0.042458100558659215
+NeurIPS,2023,Image and Video Super-Resolution & Restoration,43,3580,0.012011173184357541
+NeurIPS,2023,Information Extraction & Summarization,10,3580,0.002793296089385475
+NeurIPS,2023,Kernel and Spectral Methods,158,3580,0.044134078212290505
+NeurIPS,2023,LLM Knowledge & Question Answering,79,3580,0.022067039106145252
+NeurIPS,2023,LLM Reasoning and Agentic Tool Use,111,3580,0.03100558659217877
+NeurIPS,2023,LLM Safety and Jailbreak Attacks,19,3580,0.005307262569832402
+NeurIPS,2023,Machine Translation and Multilingual NLP,11,3580,0.003072625698324022
+NeurIPS,2023,Object Recognition and Feature Matching,22,3580,0.006145251396648044
+NeurIPS,2023,Online Learning and Bandits,197,3580,0.05502793296089385
+NeurIPS,2023,Reinforcement Learning Foundations,357,3580,0.09972067039106146
+NeurIPS,2023,Semi-Supervised Learning & Domain Adaptation,135,3580,0.03770949720670391
+NeurIPS,2023,Speech and Audio Language Models,35,3580,0.009776536312849162
+NeurIPS,2023,Stochastic and Convex Optimization,179,3580,0.05
+NeurIPS,2023,Vision-Language Models & Captioning,141,3580,0.039385474860335196
+NeurIPS,2023,Visual Recognition and Object Detection,148,3580,0.041340782122905026
+NeurIPS,2024,3D Scene Reconstruction and Geometry,283,4421,0.06401266681746211
+NeurIPS,2024,Adversarial Robustness & ML Security,141,4421,0.031893236824247904
+NeurIPS,2024,Bayesian Inference for Dynamical Systems,232,4421,0.05247681520018095
+NeurIPS,2024,Causal Inference and Discovery,77,4421,0.017416874010404884
+NeurIPS,2024,Computational Neuroscience & Spiking Networks,88,4421,0.019904998869034154
+NeurIPS,2024,Conversational AI and Social Dynamics,52,4421,0.011762044786247455
+NeurIPS,2024,Deep Learning Theory and Generalization,172,4421,0.03890522506220312
+NeurIPS,2024,Efficient Transfer and Model Reuse,164,4421,0.03709567971047274
+NeurIPS,2024,Efficient Transformer LLM Training,269,4421,0.06084596245193395
+NeurIPS,2024,Face Recognition and Modeling,27,4421,0.006107215562090025
+NeurIPS,2024,"Fairness, Ranking, and Conformal Prediction",95,4421,0.021488351051798235
+NeurIPS,2024,Federated Learning and Differential Privacy,134,4421,0.030309884641483827
+NeurIPS,2024,Graph Neural Networks and Generation,239,4421,0.054060167382945036
+NeurIPS,2024,Human Video Understanding & Motion,138,4421,0.031214657317349015
+NeurIPS,2024,Image Generation with Diffusion Models,231,4421,0.05225062203121466
+NeurIPS,2024,Image and Video Super-Resolution & Restoration,86,4421,0.01945261253110156
+NeurIPS,2024,Information Extraction & Summarization,12,4421,0.0027143180275955667
+NeurIPS,2024,Kernel and Spectral Methods,121,4421,0.027369373444921963
+NeurIPS,2024,LLM Knowledge & Question Answering,169,4421,0.03822664555530423
+NeurIPS,2024,LLM Reasoning and Agentic Tool Use,275,4421,0.06220312146573174
+NeurIPS,2024,LLM Safety and Jailbreak Attacks,65,4421,0.01470255598280932
+NeurIPS,2024,Machine Translation and Multilingual NLP,13,4421,0.002940511196561864
+NeurIPS,2024,Object Recognition and Feature Matching,20,4421,0.004523863379325944
+NeurIPS,2024,Online Learning and Bandits,183,4421,0.04139334992083239
+NeurIPS,2024,Reinforcement Learning Foundations,356,4421,0.08052476815200181
+NeurIPS,2024,Semi-Supervised Learning & Domain Adaptation,121,4421,0.027369373444921963
+NeurIPS,2024,Speech and Audio Language Models,59,4421,0.013345396969011537
+NeurIPS,2024,Stochastic and Convex Optimization,185,4421,0.04184573625876498
+NeurIPS,2024,Vision-Language Models & Captioning,262,4421,0.059262610269169874
+NeurIPS,2024,Visual Recognition and Object Detection,152,4421,0.03438136168287718
+NeurIPS,2025,3D Scene Reconstruction and Geometry,192,3141,0.061127029608404965
+NeurIPS,2025,Adversarial Robustness & ML Security,88,3141,0.02801655523718561
+NeurIPS,2025,Bayesian Inference for Dynamical Systems,189,3141,0.06017191977077364
+NeurIPS,2025,Causal Inference and Discovery,50,3141,0.01591849729385546
+NeurIPS,2025,Computational Neuroscience & Spiking Networks,74,3141,0.02355937599490608
+NeurIPS,2025,Conversational AI and Social Dynamics,40,3141,0.012734797835084369
+NeurIPS,2025,Deep Learning Theory and Generalization,92,3141,0.029290035020694046
+NeurIPS,2025,Efficient Transfer and Model Reuse,77,3141,0.02451448583253741
+NeurIPS,2025,Efficient Transformer LLM Training,232,3141,0.07386182744348933
+NeurIPS,2025,Face Recognition and Modeling,14,3141,0.004457179242279528
+NeurIPS,2025,"Fairness, Ranking, and Conformal Prediction",55,3141,0.017510347023241005
+NeurIPS,2025,Federated Learning and Differential Privacy,68,3141,0.021649156319643426
+NeurIPS,2025,Graph Neural Networks and Generation,143,3141,0.04552690226042662
+NeurIPS,2025,Human Video Understanding & Motion,115,3141,0.036612543775867555
+NeurIPS,2025,Image Generation with Diffusion Models,157,3141,0.04998408150270615
+NeurIPS,2025,Image and Video Super-Resolution & Restoration,50,3141,0.01591849729385546
+NeurIPS,2025,Information Extraction & Summarization,3,3141,0.0009551098376313276
+NeurIPS,2025,Kernel and Spectral Methods,100,3141,0.03183699458771092
+NeurIPS,2025,LLM Knowledge & Question Answering,109,3141,0.034702324100604906
+NeurIPS,2025,LLM Reasoning and Agentic Tool Use,324,3141,0.10315186246418338
+NeurIPS,2025,LLM Safety and Jailbreak Attacks,45,3141,0.014326647564469915
+NeurIPS,2025,Machine Translation and Multilingual NLP,7,3141,0.002228589621139764
+NeurIPS,2025,Object Recognition and Feature Matching,20,3141,0.006367398917542184
+NeurIPS,2025,Online Learning and Bandits,105,3141,0.033428844317096466
+NeurIPS,2025,Reinforcement Learning Foundations,234,3141,0.07449856733524356
+NeurIPS,2025,Semi-Supervised Learning & Domain Adaptation,96,3141,0.030563514804202482
+NeurIPS,2025,Speech and Audio Language Models,56,3141,0.017828716969118114
+NeurIPS,2025,Stochastic and Convex Optimization,114,3141,0.03629417382999045
+NeurIPS,2025,Vision-Language Models & Captioning,220,3141,0.07004138809296402
+NeurIPS,2025,Visual Recognition and Object Detection,72,3141,0.022922636103151862
+NeurIPS,2026,3D Scene Reconstruction and Geometry,6,53,0.11320754716981132
+NeurIPS,2026,Adversarial Robustness & ML Security,2,53,0.03773584905660377
+NeurIPS,2026,Bayesian Inference for Dynamical Systems,2,53,0.03773584905660377
+NeurIPS,2026,Computational Neuroscience & Spiking Networks,1,53,0.018867924528301886
+NeurIPS,2026,Conversational AI and Social Dynamics,3,53,0.05660377358490566
+NeurIPS,2026,Deep Learning Theory and Generalization,2,53,0.03773584905660377
+NeurIPS,2026,Efficient Transfer and Model Reuse,1,53,0.018867924528301886
+NeurIPS,2026,Efficient Transformer LLM Training,4,53,0.07547169811320754
+NeurIPS,2026,"Fairness, Ranking, and Conformal Prediction",4,53,0.07547169811320754
+NeurIPS,2026,Graph Neural Networks and Generation,1,53,0.018867924528301886
+NeurIPS,2026,Human Video Understanding & Motion,1,53,0.018867924528301886
+NeurIPS,2026,Image and Video Super-Resolution & Restoration,1,53,0.018867924528301886
+NeurIPS,2026,Kernel and Spectral Methods,4,53,0.07547169811320754
+NeurIPS,2026,LLM Knowledge & Question Answering,2,53,0.03773584905660377
+NeurIPS,2026,LLM Reasoning and Agentic Tool Use,4,53,0.07547169811320754
+NeurIPS,2026,LLM Safety and Jailbreak Attacks,1,53,0.018867924528301886
+NeurIPS,2026,Online Learning and Bandits,2,53,0.03773584905660377
+NeurIPS,2026,Reinforcement Learning Foundations,5,53,0.09433962264150944
+NeurIPS,2026,Semi-Supervised Learning & Domain Adaptation,2,53,0.03773584905660377
+NeurIPS,2026,Stochastic and Convex Optimization,2,53,0.03773584905660377
+NeurIPS,2026,Vision-Language Models & Captioning,3,53,0.05660377358490566

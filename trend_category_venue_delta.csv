@@ -1,0 +1,121 @@
+venue,cat,n,early,late,delta
+ACL,3D Scene Reconstruction and Geometry,16,0.0012,0.0008,-0.0003
+ACL,Adversarial Robustness & ML Security,245,0.0032,0.0197,0.0165
+ACL,Bayesian Inference for Dynamical Systems,24,0.0005,0.0011,0.0005
+ACL,Causal Inference and Discovery,10,0.0,0.0007,0.0007
+ACL,Computational Neuroscience & Spiking Networks,11,0.0006,0.0008,0.0002
+ACL,Conversational AI and Social Dynamics,2742,0.1295,0.159,0.0295
+ACL,Deep Learning Theory and Generalization,9,0.002,0.0002,-0.0017
+ACL,Efficient Transfer and Model Reuse,152,0.0011,0.0111,0.01
+ACL,Efficient Transformer LLM Training,947,0.0097,0.0699,0.0602
+ACL,Face Recognition and Modeling,5,0.0,0.0004,0.0004
+ACL,"Fairness, Ranking, and Conformal Prediction",51,0.0026,0.0028,0.0002
+ACL,Federated Learning and Differential Privacy,26,0.0,0.0023,0.0023
+ACL,Graph Neural Networks and Generation,69,0.002,0.0054,0.0034
+ACL,Human Video Understanding & Motion,62,0.0038,0.0038,0.0
+ACL,Image Generation with Diffusion Models,41,0.0005,0.0032,0.0027
+ACL,Image and Video Super-Resolution & Restoration,4,0.0,0.0004,0.0004
+ACL,Information Extraction & Summarization,2360,0.2892,0.0681,-0.2211
+ACL,Kernel and Spectral Methods,34,0.0037,0.0006,-0.0031
+ACL,LLM Knowledge & Question Answering,3404,0.1171,0.2191,0.1021
+ACL,LLM Reasoning and Agentic Tool Use,2129,0.0198,0.1721,0.1523
+ACL,LLM Safety and Jailbreak Attacks,474,0.0019,0.0393,0.0374
+ACL,Machine Translation and Multilingual NLP,3357,0.3531,0.0798,-0.2732
+ACL,Object Recognition and Feature Matching,13,0.0006,0.0003,-0.0003
+ACL,Online Learning and Bandits,18,0.0024,0.0007,-0.0017
+ACL,Reinforcement Learning Foundations,81,0.0025,0.0055,0.003
+ACL,Semi-Supervised Learning & Domain Adaptation,83,0.0031,0.0051,0.002
+ACL,Speech and Audio Language Models,599,0.0132,0.0412,0.028
+ACL,Stochastic and Convex Optimization,6,0.0006,0.0003,-0.0004
+ACL,Vision-Language Models & Captioning,1158,0.0337,0.0838,0.0501
+ACL,Visual Recognition and Object Detection,43,0.0025,0.0024,-0.0001
+CVPR,3D Scene Reconstruction and Geometry,3985,0.1913,0.2473,0.056
+CVPR,Adversarial Robustness & ML Security,488,0.0159,0.0325,0.0166
+CVPR,Bayesian Inference for Dynamical Systems,83,0.0094,0.0026,-0.0069
+CVPR,Causal Inference and Discovery,14,0.0003,0.0005,0.0002
+CVPR,Computational Neuroscience & Spiking Networks,67,0.0033,0.0055,0.0022
+CVPR,Conversational AI and Social Dynamics,53,0.0022,0.0038,0.0016
+CVPR,Deep Learning Theory and Generalization,151,0.0096,0.0075,-0.0022
+CVPR,Efficient Transfer and Model Reuse,803,0.0436,0.042,-0.0016
+CVPR,Efficient Transformer LLM Training,51,0.0003,0.0055,0.0051
+CVPR,Face Recognition and Modeling,782,0.0493,0.0331,-0.0162
+CVPR,"Fairness, Ranking, and Conformal Prediction",59,0.0048,0.0028,-0.0021
+CVPR,Federated Learning and Differential Privacy,127,0.0007,0.0111,0.0104
+CVPR,Graph Neural Networks and Generation,95,0.0062,0.0036,-0.0026
+CVPR,Human Video Understanding & Motion,2540,0.1763,0.1201,-0.0561
+CVPR,Image Generation with Diffusion Models,1082,0.0245,0.0828,0.0584
+CVPR,Image and Video Super-Resolution & Restoration,1262,0.0643,0.0728,0.0085
+CVPR,Information Extraction & Summarization,1,0.0,0.0002,0.0002
+CVPR,Kernel and Spectral Methods,422,0.0645,0.0073,-0.0572
+CVPR,LLM Knowledge & Question Answering,14,0.0003,0.001,0.0006
+CVPR,LLM Reasoning and Agentic Tool Use,30,0.0,0.0032,0.0032
+CVPR,LLM Safety and Jailbreak Attacks,2,0.0,0.0003,0.0003
+CVPR,Machine Translation and Multilingual NLP,3,0.0004,0.0,-0.0004
+CVPR,Object Recognition and Feature Matching,776,0.0698,0.0134,-0.0564
+CVPR,Online Learning and Bandits,5,0.0003,0.0003,-0.0
+CVPR,Reinforcement Learning Foundations,197,0.005,0.0175,0.0126
+CVPR,Semi-Supervised Learning & Domain Adaptation,689,0.0207,0.0358,0.0152
+CVPR,Speech and Audio Language Models,277,0.0036,0.0257,0.0222
+CVPR,Stochastic and Convex Optimization,33,0.0016,0.0015,-0.0001
+CVPR,Vision-Language Models & Captioning,1522,0.0837,0.114,0.0304
+CVPR,Visual Recognition and Object Detection,2205,0.148,0.1063,-0.0416
+ICML,3D Scene Reconstruction and Geometry,142,0.0035,0.0131,0.0096
+ICML,Adversarial Robustness & ML Security,460,0.01,0.0334,0.0234
+ICML,Bayesian Inference for Dynamical Systems,1329,0.1186,0.0784,-0.0403
+ICML,Causal Inference and Discovery,329,0.0164,0.0253,0.0089
+ICML,Computational Neuroscience & Spiking Networks,163,0.0082,0.0148,0.0066
+ICML,Conversational AI and Social Dynamics,100,0.0027,0.0085,0.0057
+ICML,Deep Learning Theory and Generalization,802,0.0622,0.0518,-0.0104
+ICML,Efficient Transfer and Model Reuse,712,0.0365,0.0476,0.0112
+ICML,Efficient Transformer LLM Training,636,0.0189,0.066,0.0471
+ICML,Face Recognition and Modeling,21,0.0009,0.0017,0.0008
+ICML,"Fairness, Ranking, and Conformal Prediction",570,0.0354,0.0304,-0.0049
+ICML,Federated Learning and Differential Privacy,516,0.0213,0.0392,0.0179
+ICML,Graph Neural Networks and Generation,862,0.0256,0.071,0.0454
+ICML,Human Video Understanding & Motion,119,0.0088,0.0082,-0.0006
+ICML,Image Generation with Diffusion Models,443,0.0236,0.0365,0.0129
+ICML,Image and Video Super-Resolution & Restoration,87,0.001,0.0085,0.0075
+ICML,Information Extraction & Summarization,97,0.0084,0.0014,-0.007
+ICML,Kernel and Spectral Methods,1789,0.2334,0.0497,-0.1837
+ICML,LLM Knowledge & Question Answering,304,0.0076,0.0299,0.0223
+ICML,LLM Reasoning and Agentic Tool Use,548,0.0107,0.0592,0.0485
+ICML,LLM Safety and Jailbreak Attacks,111,0.0005,0.0134,0.0129
+ICML,Machine Translation and Multilingual NLP,108,0.011,0.0026,-0.0084
+ICML,Object Recognition and Feature Matching,58,0.0035,0.0026,-0.0009
+ICML,Online Learning and Bandits,852,0.06,0.0472,-0.0128
+ICML,Reinforcement Learning Foundations,1694,0.0816,0.104,0.0224
+ICML,Semi-Supervised Learning & Domain Adaptation,645,0.041,0.0367,-0.0043
+ICML,Speech and Audio Language Models,167,0.0105,0.0113,0.0008
+ICML,Stochastic and Convex Optimization,1163,0.1221,0.0566,-0.0656
+ICML,Vision-Language Models & Captioning,262,0.0046,0.0294,0.0249
+ICML,Visual Recognition and Object Detection,261,0.0113,0.0215,0.0102
+NeurIPS,3D Scene Reconstruction and Geometry,942,0.0136,0.0571,0.0435
+NeurIPS,Adversarial Robustness & ML Security,694,0.0173,0.0304,0.0131
+NeurIPS,Bayesian Inference for Dynamical Systems,1776,0.1138,0.0615,-0.0524
+NeurIPS,Causal Inference and Discovery,435,0.0173,0.018,0.0007
+NeurIPS,Computational Neuroscience & Spiking Networks,592,0.0333,0.0214,-0.012
+NeurIPS,Conversational AI and Social Dynamics,204,0.0074,0.0123,0.0049
+NeurIPS,Deep Learning Theory and Generalization,1182,0.0434,0.0399,-0.0035
+NeurIPS,Efficient Transfer and Model Reuse,1131,0.037,0.0384,0.0014
+NeurIPS,Efficient Transformer LLM Training,828,0.0125,0.0562,0.0436
+NeurIPS,Face Recognition and Modeling,97,0.0035,0.0051,0.0016
+NeurIPS,"Fairness, Ranking, and Conformal Prediction",648,0.0366,0.0218,-0.0148
+NeurIPS,Federated Learning and Differential Privacy,648,0.0134,0.0304,0.0169
+NeurIPS,Graph Neural Networks and Generation,1112,0.033,0.0529,0.0199
+NeurIPS,Human Video Understanding & Motion,604,0.0145,0.0315,0.017
+NeurIPS,Image Generation with Diffusion Models,864,0.0277,0.0482,0.0205
+NeurIPS,Image and Video Super-Resolution & Restoration,309,0.0086,0.0158,0.0071
+NeurIPS,Information Extraction & Summarization,104,0.0103,0.0022,-0.0081
+NeurIPS,Kernel and Spectral Methods,1776,0.1953,0.0344,-0.1609
+NeurIPS,LLM Knowledge & Question Answering,502,0.0053,0.0317,0.0264
+NeurIPS,LLM Reasoning and Agentic Tool Use,900,0.0121,0.0655,0.0533
+NeurIPS,LLM Safety and Jailbreak Attacks,140,0.0002,0.0114,0.0112
+NeurIPS,Machine Translation and Multilingual NLP,117,0.0071,0.0027,-0.0044
+NeurIPS,Object Recognition and Feature Matching,187,0.0099,0.0057,-0.0043
+NeurIPS,Online Learning and Bandits,1315,0.0762,0.0433,-0.033
+NeurIPS,Reinforcement Learning Foundations,2205,0.0627,0.0849,0.0223
+NeurIPS,Semi-Supervised Learning & Domain Adaptation,826,0.0283,0.0319,0.0036
+NeurIPS,Speech and Audio Language Models,261,0.0091,0.0137,0.0045
+NeurIPS,Stochastic and Convex Optimization,1541,0.1131,0.0427,-0.0704
+NeurIPS,Vision-Language Models & Captioning,819,0.017,0.0562,0.0393
+NeurIPS,Visual Recognition and Object Detection,754,0.0201,0.0329,0.0127
